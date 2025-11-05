@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Primary Meta Tags -->
+    <title>Veterinary Dentistry Tbilisi | Pet Dental Care ₾250+ | Bionika</title>
+    <meta name="title" content="Veterinary Dentistry Tbilisi | Pet Dental Care ₾250+ | Bionika">
+    <meta name="description" content="Expert pet dental care in Tbilisi. Teeth cleaning, scaling, extractions from ₾250. Modern equipment. English speaking vets. Book via WhatsApp 511 252 470">
+    <meta name="keywords" content="veterinary dentistry Tbilisi, pet dental care Georgia, teeth cleaning dog Tbilisi, cat dental Tbilisi, pet oral health Tbilisi">
+    <link rel="canonical" href="https://bionikavet.online/dentistry">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://bionikavet.online/dentistry">
+    <meta property="og:title" content="Veterinary Dentistry Tbilisi | Pet Dental Care ₾250+ | Bionika">
+    <meta property="og:description" content="Expert pet dental care in Tbilisi. Teeth cleaning, scaling, extractions from ₾250. Modern equipment. English speaking vets.">
+    <meta property="og:image" content="https://bionikavet.online/images/og-image.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://bionikavet.online/dentistry">
+    <meta property="twitter:title" content="Veterinary Dentistry Tbilisi | Pet Dental Care ₾250+ | Bionika">
+    <meta property="twitter:description" content="Expert pet dental care in Tbilisi. Teeth cleaning, scaling, extractions from ₾250. Modern equipment. English speaking vets.">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/favicon.png">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Preconnect for Performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "VeterinaryCare",
+      "name": "Bionika Veterinary Clinic",
+      "image": "https://thriving-gnome-830501.netlify.app/images/logo.png",
+      "url": "https://bionikavet.online",
+      "telephone": "+995511252470",
+      "priceRange": "₾₾",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "63 Beri Gabriel Salosi Avenue",
+        "addressLocality": "Tbilisi",
+        "addressRegion": "Isani",
+        "postalCode": "0162",
+        "addressCountry": "GE"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "41.7151",
+        "longitude": "44.7838"
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "11:00",
+        "closes": "20:00"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "reviewCount": "1064"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Veterinary Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Veterinary Consultation",
+              "description": "Professional vet consultation in Tbilisi with a multilingual medical team"
+            },
+            "price": "50",
+            "priceCurrency": "GEL"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Pet Vaccination",
+              "description": "Complete vaccination programs for dogs and cats in Tbilisi"
+            },
+            "price": "55",
+            "priceCurrency": "GEL"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Microchip & Pet Passport",
+              "description": "Pet microchipping and EU pet passport services in Tbilisi"
+            },
+            "price": "50",
+            "priceCurrency": "GEL"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Veterinary Dentistry",
+              "description": "Pet dental care including teeth cleaning and scaling in Tbilisi"
+            },
+            "price": "250",
+            "priceCurrency": "GEL"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Veterinary Surgery",
+              "description": "Safe surgical procedures including spaying and neutering in Tbilisi"
+            },
+            "price": "180",
+            "priceCurrency": "GEL"
+          }
+        ]
+      }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MedicalProcedure",
+      "name": "Veterinary Dentistry",
+      "description": "Professional pet dental care in Tbilisi including teeth cleaning, scaling, and extractions",
+      "procedureType": "Dental Care",
+      "howPerformed": "Professional veterinary dentistry using modern equipment",
+      "preparation": "Fasting required 8-10 hours before procedure",
+      "followUp": "Post-procedure checkup recommended after 7 days",
+      "offers": {
+        "@type": "Offer",
+        "price": "250",
+        "priceCurrency": "GEL",
+        "availability": "https://schema.org/InStock"
+      },
+      "provider": {
+        "@type": "VeterinaryCare",
+        "name": "Bionika Veterinary Clinic",
+        "telephone": "+995511252470"
+      }
+    }
+    </script>
+
+    <!-- Google Analytics (commented out - user will add their ID) -->
+    <!-- 
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XXXXXXXXXX');
+    </script>
+    -->
+
+    <!-- Event Tracking Script -->
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      document.querySelectorAll('a[href*="wa.me"]').forEach(function(link) {
+        link.addEventListener('click', function() {
+          if (typeof gtag !== 'undefined') {
+            gtag('event', 'whatsapp_click', {
+              'event_category': 'engagement',
+              'event_label': 'WhatsApp Button'
+            });
+          }
+          console.log('WhatsApp clicked');
+        });
+      });
+
+      document.querySelectorAll('a[href^="tel:"]').forEach(function(link) {
+        link.addEventListener('click', function() {
+          if (typeof gtag !== 'undefined') {
+            gtag('event', 'phone_click', {
+              'event_category': 'engagement',
+              'event_label': 'Phone Number'
+            });
+          }
+          console.log('Phone clicked');
+        });
+      });
+
+      var reportedDepths = new Set();
+      window.addEventListener('scroll', function() {
+        var maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+        if (maxScroll <= 0) { return; }
+        var currentScroll = Math.round((window.scrollY / maxScroll) * 100);
+        var bucket = Math.floor(currentScroll / 25) * 25;
+        if (bucket >= 25 && bucket <= 100 && !reportedDepths.has(bucket)) {
+          reportedDepths.add(bucket);
+          if (typeof gtag !== 'undefined') {
+            gtag('event', 'scroll_depth', {
+              'event_category': 'engagement',
+              'event_label': bucket + '%'
+            });
+          }
+        }
+      });
+    });
+    </script>
+</head>
+<body>
+    <!-- Skip to main content -->
+    <a href="#main-content" class="skip-to-main">Skip to main content</a>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.svg" alt="Bionika Veterinary Clinic logo" class="logo-image" width="48" height="48">
+            </a>
+
+            <nav class="nav">
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a href="#" class="nav-link">Services ▾</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="consultation.html" class="nav-link">Consultation & Checkups</a></li>
+                            <li><a href="emergency.html" class="nav-link">Emergency & Urgent Care</a></li>
+                            <li><a href="vaccination.html" class="nav-link">Vaccination</a></li>
+                            <li><a href="dentistry.html" class="nav-link">Veterinary Dentistry</a></li>
+                            <li><a href="surgery.html" class="nav-link">Surgery</a></li>
+                            <li><a href="passport.html" class="nav-link">Pet Passport & Microchip</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link">Contact</a>
+                    </li>
+                </ul>
+
+                <a href="tel:+995511252470" class="header-phone">
+                    📞 511 252 470
+                </a>
+
+                <a href="https://wa.me/995511252470?text=Hello!%20I'd%20like%20to%20book%20a%20dental%20checkup%20at%20Bionika%20Vet%20Clinic" class="whatsapp-header-btn" target="_blank" rel="noopener" aria-label="Contact via WhatsApp">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                    </svg>
+                </a>
+
+                <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Page Hero -->
+        <section class="page-hero">
+            <div class="container">
+                <h1>Veterinary Dentistry in Tbilisi</h1>
+                <p>Professional dental care for your pets with modern equipment and a multilingual, English-speaking veterinary team</p>
+            </div>
+        </section>
+
+        <!-- Page Content -->
+        <section class="page-content">
+            <div class="container">
+                <div class="content-wrapper">
+                    <!-- Main Content -->
+                    <div class="main-content">
+                        <h2>Professional Pet Dental Care in Tbilisi</h2>
+                        <p>Your pet's dental health is crucial to their overall wellbeing. At Bionika Veterinary Clinic in Isani, Tbilisi, our multilingual, English-speaking veterinarians provide complete oral care for dogs and cats using modern equipment and gentle techniques.</p>
+                        <p>From preventive cleanings to advanced periodontal therapy, we help your pet stay healthy, comfortable, and free from dental pain. Our 4.8-star rating from 1,064+ clients reflects our dedication to high-quality veterinary dentistry.</p>
+
+                        <section class="content-expanded">
+                            <div class="content-section">
+                                <h2>Why Pet Dental Care Matters</h2>
+                                <p>Dental health is crucial for your pet's overall well-being. Just like humans, dogs and cats need regular dental care to prevent serious health issues. Poor dental hygiene can lead to gum disease, tooth loss, and even affect vital organs like the heart, liver, and kidneys. At Bionika Veterinary Clinic in Tbilisi, our multilingual veterinary team provides comprehensive dental care to keep your pet healthy and happy.</p>
+                                
+                                <p>Studies show that by age 3, over 80% of dogs and 70% of cats show signs of dental disease. Regular professional cleaning can prevent pain, infection, and costly treatments later. Our modern facility in Isani, Tbilisi, offers state-of-the-art dental services for pets of all sizes and breeds.</p>
+                            </div>
+                            
+                            <div class="content-section">
+                                <h2>Our Veterinary Dentistry Services in Tbilisi</h2>
+                                <ul class="service-list">
+                                    <li><strong>Comprehensive Dental Examination:</strong> Thorough assessment of teeth, gums, and oral cavity by experienced veterinarians</li>
+                                    <li><strong>Professional Teeth Cleaning & Scaling:</strong> Ultrasonic cleaning to remove plaque and tartar buildup</li>
+                                    <li><strong>Tooth Extractions:</strong> Safe removal of damaged or infected teeth under anesthesia</li>
+                                    <li><strong>Gum Disease Treatment:</strong> Advanced care for periodontal disease and infections</li>
+                                    <li><strong>Dental X-Rays:</strong> Digital radiography to detect hidden problems below the gum line</li>
+                                    <li><strong>Preventive Care Advice:</strong> Home care guidance and product recommendations</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="content-section">
+                                <h2>Signs Your Pet Needs Dental Care</h2>
+                                <p>Watch for these warning signs that indicate your pet may need professional dental attention:</p>
+                                <ul class="warning-signs">
+                                    <li>Bad breath (halitosis)</li>
+                                    <li>Yellow or brown tartar buildup on teeth</li>
+                                    <li>Red, swollen, or bleeding gums</li>
+                                    <li>Difficulty eating or chewing</li>
+                                    <li>Dropping food while eating</li>
+                                    <li>Pawing at the mouth or face</li>
+                                    <li>Excessive drooling</li>
+                                    <li>Loose or missing teeth</li>
+                                    <li>Changes in eating habits or weight loss</li>
+                                </ul>
+                                <p>If you notice any of these symptoms, contact Bionika immediately at <a href="tel:+995511252470">511 252 470</a>. Our team communicates clearly in English and offers multilingual support, addressing your concerns promptly.</p>
+                            </div>
+                            
+                            <div class="content-section">
+                                <h2>What to Expect During Your Pet's Dental Procedure</h2>
+                                <p>At Bionika Veterinary Clinic, we follow international standards for pet dental care. Here's what happens during a typical dental cleaning appointment at our Tbilisi clinic:</p>
+                                
+                                <ol class="procedure-steps">
+                                    <li><strong>Pre-Anesthetic Examination:</strong> Blood tests and physical exam to ensure your pet is healthy for anesthesia</li>
+                                    <li><strong>Safe Anesthesia:</strong> Modern anesthetic protocols for maximum safety and comfort</li>
+                                    <li><strong>Full Oral Examination:</strong> Detailed inspection of each tooth and the entire oral cavity</li>
+                                    <li><strong>Professional Cleaning:</strong> Ultrasonic scaling above and below the gum line</li>
+                                    <li><strong>Polishing:</strong> Smoothing tooth surfaces to prevent future plaque buildup</li>
+                                    <li><strong>Recovery Monitoring:</strong> Careful supervision until your pet is fully awake</li>
+                                    <li><strong>Post-Care Instructions:</strong> Detailed home care guidance with multilingual support</li>
+                                </ol>
+                                
+                                <p>Most pets recover quickly and can eat soft food the same evening. Our veterinarians will provide pain medication if needed and schedule a follow-up checkup.</p>
+                            </div>
+                            
+                            <div class="content-section">
+                                <h2>Why Choose Bionika for Veterinary Dentistry in Tbilisi</h2>
+                                <div class="benefits-grid">
+                                    <div class="benefit-card">
+                                        <h3>🗣️ Multilingual Team</h3>
+                                        <p>Our veterinarians provide English-led care with additional language support, so there are no communication barriers.</p>
+                                    </div>
+                                    <div class="benefit-card">
+                                        <h3>🏥 Modern Equipment</h3>
+                                        <p>We use the latest ultrasonic scalers, dental X-ray systems, and monitoring equipment to ensure safe, effective treatments.</p>
+                                    </div>
+                                    <div class="benefit-card">
+                                        <h3>⭐ Trusted by 1,000+</h3>
+                                        <p>With a 4.8-star rating and over 1,064 positive reviews, pet owners across Tbilisi trust Bionika for their pets' dental care.</p>
+                                    </div>
+                                    <div class="benefit-card">
+                                        <h3>💰 Transparent Pricing</h3>
+                                        <p>Starting from ₾250, with no hidden fees. We provide detailed cost estimates before any procedure.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="faq-section">
+                                <h2>Frequently Asked Questions About Pet Dentistry</h2>
+                                
+                                <div class="faq-item">
+                                    <h3>How often does my pet need dental cleaning?</h3>
+                                    <p>Most dogs and cats benefit from professional cleaning every 1-2 years. However, small breeds and older pets may need more frequent cleanings. Our veterinarians will recommend a schedule based on your pet's individual needs.</p>
+                                </div>
+                                
+                                <div class="faq-item">
+                                    <h3>Is anesthesia safe for my pet?</h3>
+                                    <p>Yes, when performed properly. At Bionika, we conduct pre-anesthetic blood tests and use modern monitoring equipment throughout the procedure. Our experienced team has performed thousands of safe dental procedures.</p>
+                                </div>
+                                
+                                <div class="faq-item">
+                                    <h3>What does the ₾250 starting price include?</h3>
+                                    <p>The base price includes pre-anesthetic exam, anesthesia, professional cleaning and scaling, polishing, and recovery monitoring. If extra treatments are required we'll discuss them before proceeding.</p>
+                                </div>
+                                
+                                <div class="faq-item">
+                                    <h3>Can I get my pet's teeth cleaned without anesthesia?</h3>
+                                    <p>We don't recommend anesthesia-free cleaning. It's stressful for pets, doesn't clean below the gum line (where disease starts), and can be dangerous. Professional cleaning under anesthesia is safer and more effective.</p>
+                                </div>
+                                
+                                <div class="faq-item">
+                                    <h3>How do I prepare my pet for dental surgery?</h3>
+                                    <p>Your pet should fast for 8-10 hours before the procedure (water is allowed). Our team will provide detailed instructions when you book and is happy to answer questions in English with multilingual support.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="cta-section">
+                                <h2>Book Your Pet's Dental Checkup Today</h2>
+                                <p>Don't wait until dental problems become painful and expensive. Schedule a consultation with our English-speaking veterinarians in Tbilisi.</p>
+                                <div class="cta-buttons">
+                                    <a href="https://wa.me/995511252470?text=Hello!%20I'd%20like%20to%20book%20a%20dental%20checkup%20for%20my%20pet%20at%20Bionika." class="btn btn-primary btn-whatsapp">Book via WhatsApp</a>
+                                    <a href="tel:+995511252470" class="btn btn-secondary">Call 511 252 470</a>
+                                </div>
+                            </div>
+                        </section>
+                        <section class="related-services">
+                            <h2>Related Veterinary Services</h2>
+                            <div class="related-grid">
+                                <a href="consultation.html" class="related-card">
+                                    <h3>Consultation</h3>
+                                    <p>General health checkup</p>
+                                    <span class="price">From ₾50</span>
+                                </a>
+                                <a href="vaccination.html" class="related-card">
+                                    <h3>Vaccination</h3>
+                                    <p>Protect your pet</p>
+                                    <span class="price">₾55-60</span>
+                                </a>
+                                <a href="surgery.html" class="related-card">
+                                    <h3>Surgery</h3>
+                                    <p>Safe surgical procedures</p>
+                                    <span class="price">From ₾180</span>
+                                </a>
+                            </div>
+                        </section>
+                    </div>
+                    <!-- Sidebar -->
+                    <aside class="sidebar">
+                        <!-- Price Box -->
+                        <div class="price-box">
+                            <h3>Dental Services</h3>
+                            <div class="price-amount">From ₾250</div>
+                            <p class="price-note">Final price depends on treatment complexity</p>
+                            <a href="https://wa.me/995511252470?text=Hello!%20I'd%20like%20to%20book%20a%20dental%20checkup" class="btn btn-secondary" target="_blank" rel="noopener">
+                                Book Now
+                            </a>
+                        </div>
+
+                        <!-- Contact Info -->
+                        <div class="cta-box">
+                            <h3>Contact Us</h3>
+                            <p>📞 <a href="tel:+995511252470">511 252 470</a></p>
+                            <p>⏰ Daily: 11:00 - 20:00</p>
+                            <p>📍 63 Beri Gabriel Salosi Ave, Tbilisi</p>
+                            <p><strong>Multilingual Support Available</strong></p>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <a href="index.html" class="footer-logo">
+                        <img src="images/logo.svg" alt="Bionika Veterinary Clinic logo" class="footer-logo-image" width="62" height="62">
+                    </a>
+                    <p>Professional veterinary clinic in Tbilisi providing comprehensive pet care services. Our experienced multilingual veterinary team is dedicated to keeping your pets healthy and happy.</p>
+                    <p><strong>Multilingual Veterinary Team</strong></p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="consultation.html">Consultation & Checkups</a></li>
+                        <li><a href="emergency.html">Emergency & Urgent Care</a></li>
+                        <li><a href="dentistry.html">Veterinary Dentistry</a></li>
+                        <li><a href="vaccination.html">Vaccination</a></li>
+                        <li><a href="passport.html">Pet Passport & Microchip</a></li>
+                        <li><a href="surgery.html">Surgery</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Our Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="consultation.html">Consultation - ₾50</a></li>
+                        <li><a href="vaccination.html">Vaccination - ₾55-60</a></li>
+                        <li><a href="passport.html">Microchipping - ₾50</a></li>
+                        <li><a href="dentistry.html">Dentistry - From ₾250</a></li>
+                        <li><a href="surgery.html">Surgery - From ₾180</a></li>
+                        <li><a href="emergency.html">Emergency Support - Call Now</a></li>
+                        <li><a href="index.html#services">Grooming - From ₾80</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <ul class="footer-links">
+                        <li>📍 63 Beri Gabriel Salosi Avenue<br>Tbilisi 0162, Georgia</li>
+                        <li>📞 <a href="tel:+995511252470">+995 511 252 470</a></li>
+                        <li>⏰ Daily: 11:00 - 20:00</li>
+                        <li>
+                            <a href="https://wa.me/995511252470" target="_blank" rel="noopener" class="btn btn-whatsapp" style="margin-top: 10px;">
+                                WhatsApp Booking
+                            </a>
+                        </li>
+                    </ul>
+
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.646-1.44-1.44 0-.794.646-1.439 1.44-1.439.793-.001 1.44.645 1.44 1.439z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Bionika Veterinary Clinic. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/995511252470?text=Hello!%20I'd%20like%20to%20book%20an%20appointment%20at%20Bionika%20Vet%20Clinic.%20" 
+       class="whatsapp-float" 
+       target="_blank"
+       aria-label="Contact us on WhatsApp">
+      <svg width="32" height="32" viewBox="0 0 32 32" fill="white">
+        <path d="M16 0C7.164 0 0 7.164 0 16c0 2.828.736 5.484 2.028 7.78L.068 31.292l7.716-2.028C10.08 30.556 12.964 31.292 16 31.292c8.836 0 16-7.164 16-16S24.836 0 16 0zm0 29.36c-2.544 0-5.004-.684-7.152-1.984l-.512-.304-5.312 1.392 1.42-5.188-.332-.532C2.732 20.596 1.932 18.356 1.932 16c0-7.756 6.312-14.068 14.068-14.068S30.068 8.244 30.068 16 23.756 30.068 16 30.068z"/>
+        <path d="M23.116 19.228c-.388-.196-2.296-1.132-2.652-1.26-.356-.132-.616-.196-.876.196-.26.388-1.008 1.26-1.236 1.52-.228.26-.456.292-.844.096-.388-.196-1.64-.604-3.124-1.928-1.156-1.032-1.936-2.308-2.164-2.696-.228-.388-.024-.596.172-.792.176-.176.388-.456.584-.684.196-.228.26-.388.388-.648.132-.26.068-.488-.032-.684-.1-.196-.876-2.112-1.2-2.888-.316-.756-.636-.652-.876-.664-.228-.012-.488-.012-.748-.012s-.684.096-.876.484c-.292.388-1.112 1.088-1.112 2.652s1.136 3.076 1.296 3.288c.16.212 2.244 3.428 5.436 4.804.76.328 1.352.524 1.812.672.764.244 1.46.208 2.008.128.612-.092 1.888-.772 2.152-1.516.264-.744.264-1.38.184-1.516-.08-.132-.292-.212-.68-.408z"/>
+      </svg>
+    </a>
+
+    <!-- JavaScript -->
+    <script src="js/main.js" defer></script>
+</body>
+</html>

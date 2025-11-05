@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Primary Meta Tags -->
+    <title>Emergency Vet Tbilisi | Urgent Care & Stabilisation | Bionika</title>
+    <meta name="title" content="Emergency Vet Tbilisi | Urgent Care & Stabilisation | Bionika">
+    <meta name="description" content="Emergency veterinarian in Tbilisi. Trauma, poisoning, breathing issues. Call +995 511 252 470. Multilingual support with partner hospitals 24/7.">
+    <meta name="keywords" content="emergency vet Tbilisi, urgent vet care Georgia, 24/7 veterinarian Tbilisi, after-hours vet Tbilisi, pet emergency clinic Tbilisi">
+    <link rel="canonical" href="https://bionikavet.online/emergency">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://bionikavet.online/emergency">
+    <meta property="og:title" content="Emergency Vet Tbilisi | Urgent Care & Stabilisation | Bionika">
+    <meta property="og:description" content="Multilingual emergency veterinarians in Tbilisi. Immediate stabilisation, trauma care, surgery coordination.">
+    <meta property="og:image" content="https://bionikavet.online/images/og-image.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://bionikavet.online/emergency">
+    <meta property="twitter:title" content="Emergency Vet Tbilisi | Urgent Care & Stabilisation | Bionika">
+    <meta property="twitter:description" content="Multilingual emergency veterinarians in Tbilisi. Immediate stabilisation, trauma care, surgery coordination.">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/favicon.png">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Preconnect for Performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "VeterinaryCare",
+      "name": "Bionika Veterinary Clinic",
+      "image": "https://thriving-gnome-830501.netlify.app/images/logo.png",
+      "url": "https://bionikavet.online",
+      "telephone": "+995511252470",
+      "priceRange": "₾₾",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "63 Beri Gabriel Salosi Avenue",
+        "addressLocality": "Tbilisi",
+        "addressRegion": "Isani",
+        "postalCode": "0162",
+        "addressCountry": "GE"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "41.7151",
+        "longitude": "44.7838"
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "11:00",
+        "closes": "20:00"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "reviewCount": "1064"
+      },
+      "medicalSpecialty": "Emergency",
+      "availableService": {
+        "@type": "MedicalProcedure",
+        "name": "Emergency Veterinary Care",
+        "description": "Emergency stabilisation, trauma management, and surgical coordination for pets in Tbilisi",
+        "howPerformed": "Veterinary team provides triage, stabilisation, diagnostics, and coordinates surgery or hospitalisation if required"
+      }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MedicalProcedure",
+      "name": "Emergency Veterinary Care",
+      "description": "Immediate stabilisation for trauma, poisoning, respiratory distress, and other urgent conditions in pets across Tbilisi",
+      "procedureType": "Emergency",
+      "howPerformed": "A veterinarian evaluates vital signs, provides oxygen, pain relief, IV fluids, and coordinates radiology or surgery as needed",
+      "preparation": "Call ahead so the team can prepare emergency medications. Safely transport your pet and bring any current medications.",
+      "followUp": "Daily updates from the medical team, recheck appointments, and WhatsApp monitoring during recovery.",
+      "provider": {
+        "@type": "VeterinaryCare",
+        "name": "Bionika Veterinary Clinic",
+        "telephone": "+995511252470"
+      }
+    }
+    </script>
+
+    <!-- Google Analytics (commented out - user will add their ID) -->
+    <!-- 
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XXXXXXXXXX');
+    </script>
+    -->
+
+    <!-- Event Tracking Script -->
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      document.querySelectorAll('a[href*="wa.me"]').forEach(function(link) {
+        link.addEventListener('click', function() {
+          if (typeof gtag !== 'undefined') {
+            gtag('event', 'whatsapp_click', {
+              'event_category': 'engagement',
+              'event_label': 'WhatsApp Button'
+            });
+          }
+          console.log('WhatsApp clicked');
+        });
+      });
+
+      document.querySelectorAll('a[href^="tel:"]').forEach(function(link) {
+        link.addEventListener('click', function() {
+          if (typeof gtag !== 'undefined') {
+            gtag('event', 'phone_click', {
+              'event_category': 'engagement',
+              'event_label': 'Phone Number'
+            });
+          }
+          console.log('Phone clicked');
+        });
+      });
+
+      var reportedDepths = new Set();
+      window.addEventListener('scroll', function() {
+        var maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+        if (maxScroll <= 0) { return; }
+        var currentScroll = Math.round((window.scrollY / maxScroll) * 100);
+        var bucket = Math.floor(currentScroll / 25) * 25;
+        if (bucket >= 25 && bucket <= 100 && !reportedDepths.has(bucket)) {
+          reportedDepths.add(bucket);
+          if (typeof gtag !== 'undefined') {
+            gtag('event', 'scroll_depth', {
+              'event_category': 'engagement',
+              'event_label': bucket + '%'
+            });
+          }
+        }
+      });
+    });
+    </script>
+</head>
+<body>
+    <!-- Skip to main content - Accessibility -->
+    <a href="#main-content" class="skip-to-main">Skip to main content</a>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <!-- Logo -->
+            <a href="index.html" class="logo">
+                <img src="images/logo.svg" alt="Bionika Veterinary Clinic logo" class="logo-image" width="48" height="48">
+            </a>
+
+            <!-- Navigation -->
+            <nav class="nav">
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a href="#" class="nav-link">Services ▾</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="consultation.html" class="nav-link">Consultation & Checkups</a></li>
+                            <li><a href="emergency.html" class="nav-link">Emergency & Urgent Care</a></li>
+                            <li><a href="vaccination.html" class="nav-link">Vaccination</a></li>
+                            <li><a href="dentistry.html" class="nav-link">Veterinary Dentistry</a></li>
+                            <li><a href="surgery.html" class="nav-link">Surgery</a></li>
+                            <li><a href="passport.html" class="nav-link">Pet Passport & Microchip</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link">Contact</a>
+                    </li>
+                </ul>
+
+                <!-- Header Phone (Desktop) -->
+                <a href="tel:+995511252470" class="header-phone">
+                    📞 511 252 470
+                </a>
+
+                <!-- WhatsApp Button (Mobile) -->
+                <a href="https://wa.me/995511252470?text=Emergency%20help%20for%20my%20pet%20in%20Tbilisi" class="whatsapp-header-btn" target="_blank" rel="noopener" aria-label="Contact via WhatsApp">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                    </svg>
+                </a>
+
+                <!-- Mobile Menu Toggle -->
+                <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Page Hero -->
+        <section class="page-hero emergency-hero">
+            <div class="container">
+                <h1>Emergency Veterinary Care in Tbilisi</h1>
+                <p>Immediate triage, stabilisation, and surgery coordination for urgent cases — multilingual, English-speaking vets ready to help.</p>
+            </div>
+        </section>
+
+        <!-- Page Content -->
+        <section class="page-content">
+            <div class="container">
+                <div class="content-wrapper">
+                    <!-- Main Content -->
+                    <div class="main-content">
+                        <h2>Call +995 511 252 470 for Immediate Support</h2>
+                        <p>When minutes matter, our emergency team springs into action. We stabilise trauma, poisoning, allergic reactions, respiratory distress, dystocia, and post-surgical complications. The clinic is equipped with oxygen therapy, IV pumps, monitoring, and surgical theatre. After hours the on-call veterinarian coordinates care with trusted 24/7 hospitals in Tbilisi.</p>
+
+                        <section class="content-expanded">
+                            <div class="content-section">
+                                <h2>Common Emergencies We Treat</h2>
+                                <ul class="service-list">
+                                    <li>Severe vomiting or diarrhea with blood.</li>
+                                    <li>Suspected poisoning (xylitol, grapes, human meds).</li>
+                                    <li>Hit-by-car trauma, fractures, deep wounds.</li>
+                                    <li>Breathing difficulties, choking, cyanosis.</li>
+                                    <li>Dystocia (difficult labour) and post-partum complications.</li>
+                                    <li>Seizures, collapse, heat stroke in Tbilisi summers.</li>
+                                </ul>
+                                <p>Call before arrival so we can prepare antidotes, oxygen, or surgical staff. We provide instructions on safe transport and first aid while you are on the way.</p>
+                            </div>
+
+                            <div class="content-section">
+                                <h2>Emergency Process at Bionika</h2>
+                                <ol class="procedure-steps">
+                                    <li><strong>Phone triage:</strong> veterinarian gathers vital information, advises first aid, and prepares the team.</li>
+                                    <li><strong>Arrival & assessment:</strong> immediate vital sign check, oxygen, IV catheter, pain control.</li>
+                                    <li><strong>Diagnostics:</strong> point-of-care bloodwork, X-ray, ultrasound as needed.</li>
+                                    <li><strong>Stabilisation & treatment:</strong> fluid therapy, medications, wound management, emergency surgery if required.</li>
+                                    <li><strong>Monitoring & follow-up:</strong> hospitalisation at partner facility or home care with WhatsApp updates.</li>
+                                </ol>
+                                <p>Our surgeons and anesthesiologists remain on call for rapid intervention. We keep owners informed every step of the way in English, with multilingual support when needed.</p>
+                            </div>
+
+                            <div class="content-section">
+                                <h2>Pricing & Payment Information</h2>
+                                <p>Emergency care is billed transparently after stabilisation. Typical costs:</p>
+                                <ul class="service-list">
+                                    <li><strong>Emergency consultation & triage:</strong> ₾80</li>
+                                    <li><strong>IV line + medications:</strong> ₾70-120</li>
+                                    <li><strong>Emergency surgery:</strong> ₾280+ (anerly estimate depending on complexity)</li>
+                                    <li><strong>Hospitalisation (partner clinics):</strong> billed separately — we negotiate on your behalf.</li>
+                                </ul>
+                                <p>We accept cash, local cards, and online transfers. Detailed invoices are provided in EN/RU for insurance claims.</p>
+                            </div>
+
+                            <div class="content-section">
+                                <h2>After-Hours & 24/7 Coordination</h2>
+                                <p>Although the clinic operates 11:00-20:00, emergencies do not wait. Our on-call veterinarian answers the hotline, guides stabilisation, and directs you to the nearest 24/7 facility when surgery or hospitalisation cannot be delayed. We follow up with daily check-ins and coordinate discharge back to Bionika for continued care.</p>
+                            </div>
+                        </section>
+
+                        <div class="cta-section">
+                            <h2>Emergency? Do Not Wait.</h2>
+                            <p>Call now so our team can prepare. WhatsApp is ideal for sending videos, photos, or location updates on the way to the clinic.</p>
+                            <div class="cta-buttons">
+                                <a href="tel:+995511252470" class="btn btn-secondary">Call 511 252 470</a>
+                                <a href="https://wa.me/995511252470?text=Emergency%20help%20for%20my%20pet%20in%20Tbilisi" class="btn btn-primary btn-whatsapp">Share Case on WhatsApp</a>
+                            </div>
+                        </div>
+
+                        <div class="faq-section">
+                            <h2>Emergency FAQ</h2>
+                            <div class="faq-item">
+                                <h3>Работаете ли вы круглосуточно?</h3>
+                                <p>Клиника открыта ежедневно с 11:00 до 20:00. После закрытия дежурный врач отвечает на звонки, консультирует и направляет в круглосуточные стационары-партнёры Тбилиси.</p>
+                            </div>
+                            <div class="faq-item">
+                                <h3>Можно ли приехать без записи?</h3>
+                                <p>Да. В экстренных случаях вы можете ехать сразу. Позвоните по дороге — мы подготовим операционную, кислород и необходимые препараты.</p>
+                            </div>
+                            <div class="faq-item">
+                                <h3>Как поступать при подозрении на отравление?</h3>
+                                <p>Позвоните нам немедленно, сообщите вес животного и подозреваемое вещество. Не вызывайте рвоту без рекомендаций врача — некоторые токсины могут повредить пищевод.</p>
+                            </div>
+                            <div class="faq-item">
+                                <h3>Можете ли вы организовать госпитализацию?</h3>
+                                <p>Да. Мы сотрудничаем с круглосуточными клиниками Тбилиси, передаем историю заболевания и остаёмся на связи до полного восстановления питомца.</p>
+                            </div>
+                            <div class="faq-item">
+                                <h3>Какие документы нужно взять с собой?</h3>
+                                <p>Возьмите паспорт питомца, список лекарств и любые снимки или анализы. Если нет времени, пришлите фото документов в WhatsApp — мы подготовим карту до вашего приезда.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sidebar -->
+                    <aside class="sidebar">
+                        <div class="sidebar-card emergency-card">
+                            <h3>Emergency Hotline</h3>
+                            <p><strong>Call:</strong> <a href="tel:+995511252470">+995 511 252 470</a></p>
+                            <p><strong>WhatsApp:</strong> 24/7 case updates</p>
+                        </div>
+
+                        <div class="sidebar-card highlight">
+                            <h3>When It's an Emergency</h3>
+                            <ul class="sidebar-list">
+                                <li>Кровотечение или открытые раны</li>
+                                <li>Отказ от еды/воды > 24 часов</li>
+                                <li>Судороги, потеря сознания</li>
+                                <li>Сложные роды, отсутствие щенков/котят</li>
+                            </ul>
+                        </div>
+
+                        <div class="sidebar-card">
+                            <h3>Prepare Before You Arrive</h3>
+                            <ul class="sidebar-list">
+                                <li>Позвоните, чтобы мы подготовились</li>
+                                <li>Зафиксируйте симптомы на видео</li>
+                                <li>Безопасно перенесите питомца в переноске</li>
+                                <li>Не кормите и не поите без рекомендаций врача</li>
+                            </ul>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <section class="related-services">
+            <div class="container">
+                <h2>Continue Care After Stabilisation</h2>
+                <div class="related-grid">
+                    <a href="surgery.html" class="related-card">
+                        <h3>Surgery</h3>
+                        <p>Плановые и экстренные операции</p>
+                        <span class="price">From ₾180</span>
+                    </a>
+                    <a href="consultation.html" class="related-card">
+                        <h3>Consultation</h3>
+                        <p>Контрольное обследование после кризиса</p>
+                        <span class="price">₾50</span>
+                    </a>
+                    <a href="passport.html" class="related-card">
+                        <h3>Pet Passport</h3>
+                        <p>Документы и планы путешествий</p>
+                        <span class="price">₾50</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <!-- About Section -->
+                <div class="footer-section">
+                    <a href="index.html" class="footer-logo">
+                        <img src="images/logo.svg" alt="Bionika Veterinary Clinic logo" class="footer-logo-image" width="62" height="62">
+                    </a>
+                    <p>Professional veterinary clinic in Tbilisi providing comprehensive pet care services. Our experienced multilingual veterinary team is dedicated to keeping your pets healthy and happy.</p>
+                    <p><strong>Multilingual Veterinary Team</strong></p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="consultation.html">Consultation & Checkups</a></li>
+                        <li><a href="emergency.html">Emergency & Urgent Care</a></li>
+                        <li><a href="dentistry.html">Veterinary Dentistry</a></li>
+                        <li><a href="vaccination.html">Vaccination</a></li>
+                        <li><a href="passport.html">Pet Passport & Microchip</a></li>
+                        <li><a href="surgery.html">Surgery</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div class="footer-section">
+                    <h3>Our Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="consultation.html">Consultation - ₾50</a></li>
+                        <li><a href="vaccination.html">Vaccination - ₾55-60</a></li>
+                        <li><a href="passport.html">Microchipping - ₾50</a></li>
+                        <li><a href="dentistry.html">Dentistry - From ₾250</a></li>
+                        <li><a href="surgery.html">Surgery - From ₾180</a></li>
+                        <li><a href="emergency.html">Emergency Support - Call Now</a></li>
+                        <li><a href="emergency.html#main-content">Aftercare Plans</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <ul class="footer-links">
+                        <li>📍 63 Beri Gabriel Salosi Avenue, Tbilisi 0162, Georgia</li>
+                        <li>📞 <a href="tel:+995511252470">+995 511 252 470</a></li>
+                        <li>⏰ Daily: 11:00 - 20:00</li>
+                        <li>
+                            <a href="https://wa.me/995511252470" target="_blank" rel="noopener" class="btn btn-whatsapp" style="margin-top: 10px;">
+                                WhatsApp Booking
+                            </a>
+                        </li>
+                    </ul>
+
+                    <!-- Social Media -->
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook" title="Facebook">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram" title="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.646-1.44-1.44 0-.794.646-1.439 1.44-1.439.793-.001 1.44.645 1.44 1.439z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <p>&copy; 2025 Bionika Veterinary Clinic. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/995511252470?text=Emergency%20help%20for%20my%20pet%20in%20Tbilisi.%20" 
+       class="whatsapp-float" 
+       target="_blank"
+       aria-label="Contact us on WhatsApp">
+      <svg width="32" height="32" viewBox="0 0 32 32" fill="white">
+        <path d="M16 0C7.164 0 0 7.164 0 16c0 2.828.736 5.484 2.028 7.78L.068 31.292l7.716-2.028C10.08 30.556 12.964 31.292 16 31.292c8.836 0 16-7.164 16-16S24.836 0 16 0zm0 29.36c-2.544 0-5.004-.684-7.152-1.984l-.512-.304-5.312 1.392 1.42-5.188-.332-.532C2.732 20.596 1.932 18.356 1.932 16c0-7.756 6.312-14.068 14.068-14.068S30.068 8.244 30.068 16 23.756 30.068 16 30.068z"/>
+        <path d="M23.116 19.228c-.388-.196-2.296-1.132-2.652-1.26-.356-.132-.616-.196-.876.196-.26.388-1.008 1.26-1.236 1.52-.228.26-.456.292-.844.096-.388-.196-1.64-.604-3.124-1.928-1.156-1.032-1.936-2.308-2.164-2.696-.228-.388-.024-.596.172-.792.176-.176.388-.456.584-.684.196-.228.26-.388.388-.648.132-.26.068-.488-.032-.684-.1-.196-.876-2.112-1.2-2.888-.316-.756-.636-.652-.876-.664-.228-.012-.488-.012-.748-.012s-.684.096-.876.484c-.292.388-1.112 1.088-1.112 2.652s1.136 3.076 1.296 3.288c.16.212 2.244 3.428 5.436 4.804.76.328 1.352.524 1.812.672.764.244 1.46.208 2.008.128.612-.092 1.888-.772 2.152-1.516.264-.744.264-1.38.184-1.516-.08-.132-.292-.212-.68-.408z"/>
+      </svg>
+    </a>
+
+    <!-- JavaScript -->
+    <script src="js/main.js" defer></script>
+</body>
+</html>

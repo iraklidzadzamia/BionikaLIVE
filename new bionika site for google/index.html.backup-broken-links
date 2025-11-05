@@ -1,0 +1,1172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Primary Meta Tags -->
+    <title>Bionika Vet Clinic Tbilisi | Multilingual English-Speaking Vets</title>
+    <meta name="title" content="Bionika Vet Clinic Tbilisi | Multilingual English-Speaking Vets">
+    <meta name="description" content="Professional veterinary care in Tbilisi for expats and locals. Multilingual, English-speaking vets. Vaccination ₾55-60, Surgery ₾180+, Dentistry ₾250+. 4.8★ rating. Call 511 252 470">
+    <meta name="keywords" content="veterinary clinic Tbilisi, vet Tbilisi, English speaking vet Georgia, emergency vet Tbilisi, pet clinic Tbilisi, pet passport Tbilisi, veterinary surgery Tbilisi">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://bionikavet.online/">
+    <meta property="og:title" content="Bionika Vet Clinic Tbilisi | Multilingual English-Speaking Vets">
+    <meta property="og:description" content="Professional veterinary care in Tbilisi with a multilingual team. 4.8★ rating with 1,064+ reviews.">
+    <meta property="og:image" content="https://bionikavet.online/images/og-image.jpg">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://bionikavet.online/">
+    <meta property="twitter:title" content="Bionika Vet Clinic Tbilisi | Multilingual English-Speaking Vets">
+    <meta property="twitter:description" content="Professional veterinary care in Tbilisi with a multilingual team ready to help your pets.">
+    
+    <!-- Canonical -->
+    <link rel="canonical" href="https://bionikavet.online/">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/favicon.png">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Preconnect for Performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "VeterinaryCare",
+      "name": "Bionika Veterinary Clinic",
+      "image": "https://thriving-gnome-830501.netlify.app/images/logo.png",
+      "url": "https://bionikavet.online",
+      "telephone": "+995511252470",
+      "priceRange": "₾₾",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "63 Beri Gabriel Salosi Avenue",
+        "addressLocality": "Tbilisi",
+        "addressRegion": "Isani",
+        "postalCode": "0162",
+        "addressCountry": "GE"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "41.7151",
+        "longitude": "44.7838"
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "11:00",
+        "closes": "20:00"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "reviewCount": "1064"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Veterinary Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Veterinary Consultation",
+              "description": "Professional vet consultation in Tbilisi with multilingual doctors"
+            },
+            "price": "50",
+            "priceCurrency": "GEL"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Pet Vaccination",
+              "description": "Complete vaccination programs for dogs and cats in Tbilisi"
+            },
+            "price": "55",
+            "priceCurrency": "GEL"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Microchip & Pet Passport",
+              "description": "Pet microchipping and EU pet passport services in Tbilisi"
+            },
+            "price": "50",
+            "priceCurrency": "GEL"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Veterinary Dentistry",
+              "description": "Pet dental care including teeth cleaning and scaling in Tbilisi"
+            },
+            "price": "250",
+            "priceCurrency": "GEL"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Veterinary Surgery",
+              "description": "Safe surgical procedures including spaying and neutering in Tbilisi"
+            },
+            "price": "180",
+            "priceCurrency": "GEL"
+          }
+        ]
+      }
+    }
+    </script>
+
+    <!-- Google Analytics (commented out - user will add their ID) -->
+    <!-- 
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XXXXXXXXXX');
+    </script>
+    -->
+
+    <!-- Event Tracking Script -->
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      document.querySelectorAll('a[href*="m.me/bionikaclinic"]').forEach(function(link) {
+        link.addEventListener('click', function() {
+          if (typeof gtag !== 'undefined') {
+            gtag('event', 'messenger_click', {
+              'event_category': 'engagement',
+              'event_label': 'Messenger Button'
+            });
+          }
+          console.log('WhatsApp clicked');
+        });
+      });
+
+      document.querySelectorAll('a[href^="tel:"]').forEach(function(link) {
+        link.addEventListener('click', function() {
+          if (typeof gtag !== 'undefined') {
+            gtag('event', 'phone_click', {
+              'event_category': 'engagement',
+              'event_label': 'Phone Number'
+            });
+          }
+          console.log('Phone clicked');
+        });
+      });
+
+      var reportedDepths = new Set();
+      window.addEventListener('scroll', function() {
+        var maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+        if (maxScroll <= 0) { return; }
+        var currentScroll = Math.round((window.scrollY / maxScroll) * 100);
+        var bucket = Math.floor(currentScroll / 25) * 25;
+        if (bucket >= 25 && bucket <= 100 && !reportedDepths.has(bucket)) {
+          reportedDepths.add(bucket);
+          if (typeof gtag !== 'undefined') {
+            gtag('event', 'scroll_depth', {
+              'event_category': 'engagement',
+              'event_label': bucket + '%'
+            });
+          }
+        }
+      });
+    });
+    </script>
+</head>
+<body>
+    <!-- Skip to main content - Accessibility -->
+    <a href="#main-content" class="skip-to-main">Skip to main content</a>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <!-- Logo -->
+            <a href="index.html" class="logo">
+                <img src="images/logo.svg" alt="Bionika Veterinary Clinic logo" class="logo-image" width="48" height="48">
+            </a>
+
+            <!-- Navigation -->
+            <nav class="nav">
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="/index.html" class="nav-link">
+                            <span class="lang lang-en lang-active">Home</span>
+                            <span class="lang lang-ru">Главная</span>
+                        </a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a href="#" class="nav-link">
+                            <span class="lang lang-en lang-active">Services</span>
+                            <span class="lang lang-ru">Услуги</span>
+                            <span aria-hidden="true"> ▾</span>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li>
+                                <a href="/services/vaccination.html" class="nav-link">
+                                    <span class="lang lang-en lang-active">Vaccination</span>
+                                    <span class="lang lang-ru">Вакцинация</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="/services/pet-passport.html" class="nav-link">
+                                    <span class="lang lang-en lang-active">Pet Passport & Microchip</span>
+                                    <span class="lang lang-ru">Пет-паспорт и чипирование</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="/services/surgery.html" class="nav-link">
+                                    <span class="lang lang-en lang-active">Surgery</span>
+                                    <span class="lang lang-ru">Хирургия</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="/services/dentistry.html" class="nav-link">
+                                    <span class="lang lang-en lang-active">Dentistry</span>
+                                    <span class="lang lang-ru">Стоматология</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="/services/grooming.html" class="nav-link">
+                                    <span class="lang lang-en lang-active">Grooming</span>
+                                    <span class="lang lang-ru">Груминг</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="/services/emergency.html" class="nav-link">
+                                    <span class="lang lang-en lang-active">Emergency Care</span>
+                                    <span class="lang lang-ru">Экстренная помощь</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="/location/isani.html" class="nav-link">
+                            <span class="lang lang-en lang-active">Locations</span>
+                            <span class="lang lang-ru">Локации</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="/index.html#location" class="nav-link">
+                            <span class="lang lang-en lang-active">Contact</span>
+                            <span class="lang lang-ru">Контакты</span>
+                        </a>
+                    </li>
+                </ul>
+
+                <div class="language-switcher">
+                    <button type="button" data-lang="en" class="active">EN</button>
+                    <button type="button" data-lang="ru">RU</button>
+                </div>
+
+                <!-- Header Phone (Desktop) -->
+                <a href="tel:+995511252470" class="header-phone">
+                    📞 511 252 470
+                </a>
+
+                <!-- Messenger Button -->
+                <a href="https://m.me/bionikaclinic" class="header-messenger-btn" target="_blank" rel="noopener" aria-label="Message us on Facebook">
+                    <img src="images/messenger.svg" alt="Messenger" width="24" height="24" style="filter: brightness(0) invert(1);">
+                </a>
+
+                <!-- Mobile Menu Toggle -->
+                <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="trust-badge">
+                        <div class="rating-stars">⭐⭐⭐⭐⭐</div>
+                        <div class="rating-text">
+                            <strong class="lang lang-en lang-active">4.8 Rating</strong><strong class="lang lang-ru">Рейтинг 4.8</strong>
+                            <span class="lang lang-en lang-active"> • 1,064+ Happy Clients</span>
+                            <span class="lang lang-ru"> • более 1&nbsp;064 довольных клиентов</span>
+                        </div>
+                    </div>
+
+                    <h1>
+                        <span class="lang lang-en lang-active">Bionika — Professional Veterinary Care in Tbilisi</span>
+                        <span class="lang lang-ru">Bionika — профессиональная ветеринарная помощь в Тбилиси</span>
+                    </h1>
+                    <p class="hero-subtitle lang lang-en lang-active">Multilingual veterinary experts supporting Tbilisi’s pets and their owners</p>
+                    <p class="hero-subtitle lang lang-ru">Мультиязычная команда ветеринаров, заботящаяся о питомцах Тбилиси и их владельцах</p>
+
+                    <div class="hero-cta">
+                        <a href="https://m.me/bionikaclinic?text=Hello!%20I'd%20like%20to%20book%20an%20appointment%20at%20Bionika%20Vet%20Clinic." class="btn btn-primary btn-messenger" target="_blank" rel="noopener">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                            </svg>
+                            <span class="lang-inline lang lang-en lang-active">💙 Message on Facebook</span>
+                            <span class="lang-inline lang lang-ru">Записаться через WhatsApp</span>
+                        </a>
+                        <a href="tel:+995511252470" class="btn btn-secondary">
+                            <span class="lang-inline lang lang-en lang-active">📞 Call 511 252 470</span>
+                            <span class="lang-inline lang lang-ru">📞 Позвонить 511 252 470</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="care-overview">
+            <div class="container">
+                <div class="section-title">
+                    <h2>
+                        <span class="lang lang-en lang-active">Comprehensive Care for Every Pet</span>
+                        <span class="lang lang-ru">Комплексная забота о каждом питомце</span>
+                    </h2>
+                    <p class="section-subtitle lang lang-en lang-active">Bionika Vet Clinic brings preventive medicine, urgent treatment, and relocation support together so your pet receives consistent care from a multilingual team in Tbilisi.</p>
+                    <p class="section-subtitle lang lang-ru">Клиника Bionika объединяет профилактическую медицину, экстренное лечение и сопровождение при переездах, обеспечивая непрерывную заботу о вашем питомце со стороны мультиязычной команды в Тбилиси.</p>
+                </div>
+
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <h3>
+                            <span class="lang lang-en lang-active">Preventive Wellness & Diagnostics</span>
+                            <span class="lang lang-ru">Профилактика и диагностика</span>
+                        </h3>
+                        <p class="lang lang-en lang-active">Annual wellness plans, dental screenings, ultrasound, and laboratory testing help us detect issues early and tailor treatments for every breed and age.</p>
+                        <p class="lang lang-ru">Годовые программы здоровья, стоматологический скрининг, УЗИ и лабораторные анализы помогают нам выявлять проблемы на ранней стадии и подбирать лечение для каждой породы и возраста.</p>
+                    </div>
+                    <div class="feature-item">
+                        <h3>
+                            <span class="lang lang-en lang-active">Urgent & Surgical Expertise</span>
+                            <span class="lang lang-ru">Экстренная и хирургическая помощь</span>
+                        </h3>
+                        <p class="lang lang-en lang-active">From spay and neuter operations to complex emergency surgery, our veterinary surgeons provide clear recovery plans and daily updates.</p>
+                        <p class="lang lang-ru">От стерилизаций до сложных экстренных операций наши ветеринарные хирурги составляют понятные планы восстановления и ежедневно информируют владельцев.</p>
+                    </div>
+                    <div class="feature-item">
+                        <h3>
+                            <span class="lang lang-en lang-active">Travel & Relocation Guidance</span>
+                            <span class="lang lang-ru">Сопровождение для путешествий</span>
+                        </h3>
+                        <p class="lang lang-en lang-active">We manage microchipping, rabies titre tests, EU pet passports, and airline paperwork so international travel with your pet stays stress-free.</p>
+                        <p class="lang lang-ru">Мы организуем чипирование, титры на бешенство, EU pet passport и авиадокументы, чтобы международные поездки с питомцем проходили без стресса.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Emergency Callout Section -->
+        <section class="emergency-callout" id="emergency">
+            <div class="container">
+                <div class="emergency-grid">
+                    <div class="emergency-content">
+                        <h2>
+                            <span class="lang lang-en lang-active">Emergency & Urgent Vet Care in Tbilisi</span>
+                            <span class="lang lang-ru">Экстренная ветеринарная помощь в Тбилиси</span>
+                        </h2>
+                        <p class="lang lang-en lang-active">Injury, poisoning, or sudden pain? Our medical team stabilises urgent cases during opening hours and coordinates trusted partner hospitals after 20:00. Call us for step-by-step instructions in English.</p>
+                        <p class="lang lang-ru">Травма, отравление или внезапная боль? Наша медицинская команда стабилизирует питомца в часы работы и направит в проверенный круглосуточный стационар после 20:00. Позвоните, чтобы получить подробные инструкции.</p>
+                        <ul class="emergency-list">
+                            <li>
+                                <span class="lang lang-en lang-active">Poisoning, vomiting, seizures</span>
+                                <span class="lang lang-ru">Отравления, рвота, судороги</span>
+                            </li>
+                            <li>
+                                <span class="lang lang-en lang-active">Trauma, fractures, bleeding</span>
+                                <span class="lang lang-ru">Травмы, переломы, кровотечения</span>
+                            </li>
+                            <li>
+                                <span class="lang lang-en lang-active">Breathing distress or difficult labour</span>
+                                <span class="lang lang-ru">Затруднённое дыхание или сложные роды</span>
+                            </li>
+                            <li>
+                                <span class="lang lang-en lang-active">No food or water intake for 24+ hours</span>
+                                <span class="lang lang-ru">Отказ от еды и воды более 24 часов</span>
+                            </li>
+                        </ul>
+                        <div class="emergency-cta">
+                            <a href="tel:+995511252470" class="btn btn-secondary">
+                                <span class="lang lang-en lang-active">Emergency Call: 511 252 470</span>
+                                <span class="lang lang-ru">Экстренный звонок: 511 252 470</span>
+                            </a>
+                            <a href="https://m.me/bionikaclinic?text=Emergency%20support%20for%20my%20pet%20in%20Tbilisi" class="btn btn-primary btn-messenger" target="_blank" rel="noopener">
+                                <span class="lang lang-en lang-active">WhatsApp Triage</span>
+                                <span class="lang lang-ru">Связаться в WhatsApp</span>
+                            </a>
+                        </div>
+                        <p class="emergency-note lang lang-en lang-active">⏰ We are available every day from 11:00 to 20:00. After hours, the on-call veterinarian will guide you remotely and direct you to a 24/7 partner clinic if needed.</p>
+                        <p class="emergency-note lang lang-ru">⏰ Мы на связи ежедневно с 11:00 до 20:00. После закрытия дежурный ветеринар консультирует по телефону и направляет в круглосуточную клинику-партнёра при необходимости.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="services" id="districts">
+            <div class="container">
+                <div class="section-title">
+                    <h2>
+                        <span class="lang lang-en lang-active">Serving Isani, Varketili, Samgori, and All Tbilisi</span>
+                        <span class="lang lang-ru">Обслуживаем Исани, Варкетили, Самгори и весь Тбилиси</span>
+                    </h2>
+                    <p class="section-subtitle lang lang-en lang-active">Our vet clinic in Isani is minutes from Varketili metro, easy to reach from Samgori, and connected to every district with convenient parking and clear wayfinding.</p>
+                    <p class="section-subtitle lang lang-ru">Наша клиника в Исани находится в нескольких минутах от метро Варкетили, в шаговой доступности от Самгори и легко достигается из любого района благодаря удобной парковке и понятным ориентирам.</p>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <h3>
+                            <span class="lang lang-en lang-active">Easy Access</span>
+                            <span class="lang lang-ru">Удобный доступ</span>
+                        </h3>
+                        <p class="lang lang-en lang-active">We are located at 63 Beri Gabriel Salosi Avenue, opposite the Beri Gabriel Salosi church. Free street parking is available along the main road.</p>
+                        <p class="lang lang-ru">Мы находимся по адресу ул. Бери Габриэл Салоси, 63, напротив одноимённой церкви. Бесплатная уличная парковка расположена вдоль главной дороги.</p>
+                    </div>
+                    <div class="feature-item">
+                        <h3>
+                            <span class="lang lang-en lang-active">Convenient for Expats</span>
+                            <span class="lang lang-ru">Комфортно для экспатов</span>
+                        </h3>
+                        <p class="lang lang-en lang-active">Whether you live in Tbilisi Centre, Didi Dighomi, or New Tiflis, you can reach our multilingual vets quickly via the Kakheti Highway or metro lines.</p>
+                        <p class="lang lang-ru">Жителям центра Тбилиси, Диди Дигоми и New Tiflis легко добраться до наших мультиязычных ветеринаров по Кахетинскому шоссе или линиям метро.</p>
+                    </div>
+                    <div class="feature-item">
+                        <h3>
+                            <span class="lang lang-en lang-active">Local House Calls</span>
+                            <span class="lang lang-ru">Домашние визиты</span>
+                        </h3>
+                        <p class="lang lang-en lang-active">If your pet cannot travel, we arrange house calls within Isani and Samgori for urgent triage or follow-up checks.</p>
+                        <p class="lang lang-ru">Если питомец не может приехать, мы организуем выездные визиты в районах Исани и Самгори для экстренного осмотра или контрольных визитов.</p>
+                    </div>
+                </div>
+                <div class="cta-section">
+                    <p class="lang lang-en lang-active">Need directions? Tap the button below or explore our dedicated <a href="/location/isani.html" class="service-link">Isani veterinary clinic guide</a>.</p>
+                    <p class="lang lang-ru">Нужны подробные указания? Нажмите на кнопку ниже или изучите нашу <a href="/location/isani.html" class="service-link">страницу клиники в Исани</a>.</p>
+                    <div class="cta-buttons">
+                        <a href="https://goo.gl/maps/jw1fVWbZ5b8i9HNi9" target="_blank" rel="noopener" class="btn btn-secondary">
+                            <span class="lang lang-en lang-active">Get Directions</span>
+                            <span class="lang lang-ru">Маршрут до клиники</span>
+                        </a>
+                        <a href="tel:+995511252470" class="btn btn-primary btn-messenger">
+                            <span class="lang lang-en lang-active">Call +995 511 252 470</span>
+                            <span class="lang lang-ru">Позвонить +995 511 252 470</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services" id="services">
+            <div class="container">
+                <div class="section-title">
+                    <h2>
+                        <span class="lang lang-en lang-active">Our Veterinary Services</span>
+                        <span class="lang lang-ru">Наши ветеринарные услуги</span>
+                    </h2>
+                    <p class="section-subtitle lang lang-en lang-active">Comprehensive veterinary care for pets in Tbilisi backed by modern equipment and an experienced multilingual staff.</p>
+                    <p class="section-subtitle lang lang-ru">Комплексная ветеринарная помощь для питомцев в Тбилиси с современным оборудованием и опытной мультиязычной командой.</p>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Service Card 1 -->
+                    <div class="service-card">
+                        <div class="service-icon">🩺</div>
+                        <h3>
+                            <span class="lang lang-en lang-active">Consultation</span>
+                            <span class="lang lang-ru">Консультация</span>
+                        </h3>
+                        <p class="service-description lang lang-en lang-active">Primary wellness checkups, preventive plans, and second opinions delivered by multilingual veterinarians who make every diagnosis easy to understand.</p>
+                        <p class="service-description lang lang-ru">Первичные осмотры, профилактические программы и вторые мнения от мультиязычных ветеринаров, которые объясняют каждый диагноз простым языком.</p>
+                        <p class="service-price lang lang-en lang-active">₾50</p>
+                        <p class="service-price lang lang-ru">₾50</p>
+                        <a href="/consultation.html" class="service-link">
+                            <span class="lang lang-en lang-active">Learn more →</span>
+                            <span class="lang lang-ru">Подробнее →</span>
+                        </a>
+                    </div>
+
+                    <!-- Service Card 2 -->
+                    <div class="service-card">
+                        <div class="service-icon">💉</div>
+                        <h3>
+                            <span class="lang lang-en lang-active">Vaccination</span>
+                            <span class="lang lang-ru">Вакцинация</span>
+                        </h3>
+                        <p class="service-description lang lang-en lang-active">Core and lifestyle vaccines for dogs and cats, international vaccination cards, and automated booster reminders to keep travel plans on track.</p>
+                        <p class="service-description lang lang-ru">Основные и дополнительные прививки для собак и кошек, международные прививочные карты и автоматические напоминания о бустерах для беззаботных поездок.</p>
+                        <p class="service-price lang lang-en lang-active">₾55-60</p>
+                        <p class="service-price lang lang-ru">₾55-60</p>
+                        <a href="/services/vaccination.html" class="service-link">
+                            <span class="lang lang-en lang-active">Learn more →</span>
+                            <span class="lang lang-ru">Подробнее →</span>
+                        </a>
+                    </div>
+
+                    <!-- Service Card 3 -->
+                    <div class="service-card">
+                        <div class="service-icon">🔬</div>
+                        <h3>
+                            <span class="lang lang-en lang-active">Pet Passport & Microchip</span>
+                            <span class="lang lang-ru">Пет-паспорт и чипирование</span>
+                        </h3>
+                        <p class="service-description lang lang-en lang-active">ISO microchipping, EU pet passports, rabies titre scheduling, and airline paperwork completed from start to finish.</p>
+                        <p class="service-description lang lang-ru">ISO-чипирование, оформление EU pet passport, организация титров на бешенство и заполнение авиадокументов под ключ.</p>
+                        <p class="service-price lang lang-en lang-active">₾50 microchip / ₾25 passport</p>
+                        <p class="service-price lang lang-ru">₾50 чип / ₾25 паспорт</p>
+                        <a href="/services/pet-passport.html" class="service-link">
+                            <span class="lang lang-en lang-active">Learn more →</span>
+                            <span class="lang lang-ru">Подробнее →</span>
+                        </a>
+                    </div>
+
+                    <!-- Service Card 4 -->
+                    <div class="service-card">
+                        <div class="service-icon">✂️</div>
+                        <h3>
+                            <span class="lang lang-en lang-active">Grooming</span>
+                            <span class="lang lang-ru">Груминг</span>
+                        </h3>
+                        <p class="service-description lang lang-en lang-active">Breed-specific styling, coat restoration, nail trimming, and spa treatments with gentle products tailored to sensitive skin.</p>
+                        <p class="service-description lang lang-ru">Породные стрижки, восстановление шерсти, подрезка когтей и SPA-уход с деликатной косметикой для чувствительной кожи.</p>
+                        <p class="service-price lang lang-en lang-active">From ₾80</p>
+                        <p class="service-price lang lang-ru">От ₾80</p>
+                        <a href="/services/grooming.html" class="service-link">
+                            <span class="lang lang-en lang-active">Book now →</span>
+                            <span class="lang lang-ru">Записаться →</span>
+                        </a>
+                    </div>
+
+                    <!-- Service Card 5 -->
+                    <div class="service-card">
+                        <div class="service-icon">🦷</div>
+                        <h3>
+                            <span class="lang lang-en lang-active">Dentistry</span>
+                            <span class="lang lang-ru">Стоматология</span>
+                        </h3>
+                        <p class="service-description lang lang-en lang-active">Ultrasonic cleaning, periodontal treatment, dental X-rays, and surgery performed with advanced anesthesia monitoring.</p>
+                        <p class="service-description lang lang-ru">Ультразвуковая чистка, лечение пародонтита, дентальные рентгены и операции под контролем современной анестезии.</p>
+                        <p class="service-price lang lang-en lang-active">From ₾250</p>
+                        <p class="service-price lang lang-ru">От ₾250</p>
+                        <a href="/services/dentistry.html" class="service-link">
+                            <span class="lang lang-en lang-active">Learn more →</span>
+                            <span class="lang lang-ru">Подробнее →</span>
+                        </a>
+                    </div>
+
+                    <!-- Service Card 6 -->
+                    <div class="service-card">
+                        <div class="service-icon">⚕️</div>
+                        <h3>
+                            <span class="lang lang-en lang-active">Surgery</span>
+                            <span class="lang lang-ru">Хирургия</span>
+                        </h3>
+                        <p class="service-description lang lang-en lang-active">Planned sterilisation, emergency operations, tumor removal, and orthopedic support with continuous post-operative monitoring.</p>
+                        <p class="service-description lang lang-ru">Плановая стерилизация, экстренные операции, удаление новообразований и ортопедическая поддержка с круглосуточным послеоперационным контролем.</p>
+                        <p class="service-price lang lang-en lang-active">From ₾180</p>
+                        <p class="service-price lang lang-ru">От ₾180</p>
+                        <a href="/services/surgery.html" class="service-link">
+                            <span class="lang lang-en lang-active">Learn more →</span>
+                            <span class="lang lang-ru">Подробнее →</span>
+                        </a>
+                    </div>
+
+                    <!-- Service Card 7 -->
+                    <div class="service-card">
+                        <div class="service-icon">🔍</div>
+                        <h3>
+                            <span class="lang lang-en lang-active">Ultrasound & Diagnostics</span>
+                            <span class="lang lang-ru">УЗИ и диагностика</span>
+                        </h3>
+                        <p class="service-description lang lang-en lang-active">Abdominal, cardiac, and pregnancy ultrasound combined with in-house laboratory tests for fast answers.</p>
+                        <p class="service-description lang lang-ru">УЗИ брюшной полости, сердца и беременности в сочетании с лабораторными анализами для оперативных результатов.</p>
+                        <p class="service-price lang lang-en lang-active">₾50</p>
+                        <p class="service-price lang lang-ru">₾50</p>
+                        <a href="/consultation.html#diagnostics" class="service-link">
+                            <span class="lang lang-en lang-active">Book now →</span>
+                            <span class="lang lang-ru">Записаться →</span>
+                        </a>
+                    </div>
+
+                    <!-- Service Card 8 -->
+                    <div class="service-card">
+                        <div class="service-icon">🏥</div>
+                        <h3>
+                            <span class="lang lang-en lang-active">Emergency Care</span>
+                            <span class="lang lang-ru">Экстренная помощь</span>
+                        </h3>
+                        <p class="service-description lang lang-en lang-active">Immediate response for trauma, poisoning, and critical conditions with on-call surgeons and partner hospitals.</p>
+                        <p class="service-description lang lang-ru">Мгновенная помощь при травмах, отравлениях и критических состояниях с хирургами на связи и партнёрскими стационарами.</p>
+                        <p class="service-price lang lang-en lang-active">Call immediately</p>
+                        <p class="service-price lang lang-ru">Звоните немедленно</p>
+                        <a href="/services/emergency.html" class="service-link">
+                            <span class="lang lang-en lang-active">What to do →</span>
+                            <span class="lang lang-ru">Что делать →</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Expat Support Section -->
+        <section class="expat-support" id="expat">
+            <div class="container">
+                <div class="section-title">
+                    <h2>
+                        <span class="lang lang-en lang-active">We Speak Your Language</span>
+                        <span class="lang lang-ru">Мы говорим на вашем языке</span>
+                    </h2>
+                    <p class="section-subtitle lang lang-en lang-active">Bionika is the trusted veterinary clinic for expats, digital nomads, and Georgian families who value clear communication.</p>
+                    <p class="section-subtitle lang lang-ru">Bionika — клиника, которой доверяют экспаты, цифровые кочевники и грузинские семьи, ценящие понятное общение.</p>
+                </div>
+
+                <div class="expat-grid">
+                    <div class="expat-card">
+                        <h3>🗣️ <span class="lang lang-en lang-active">Multilingual Doctors</span><span class="lang lang-ru">Мультиязычные врачи</span></h3>
+                        <p class="lang lang-en lang-active">Every visit, summary, and discharge note is delivered in clear English with supplemental language support on request.</p>
+                        <p class="lang lang-ru">Каждый приём, выписка и рекомендации оформляются на понятном английском языке с дополнительной языковой поддержкой по запросу.</p>
+                    </div>
+                    <div class="expat-card">
+                        <h3>🧳 <span class="lang lang-en lang-active">Relocation Ready</span><span class="lang lang-ru">Готовность к переезду</span></h3>
+                        <p class="lang lang-en lang-active">We design tailored vaccination and testing timelines for relocations to the EU, UK, Canada, Middle East, and beyond.</p>
+                        <p class="lang lang-ru">Мы составляем индивидуальные графики прививок и анализов для переездов в ЕС, Великобританию, Канаду, страны Ближнего Востока и другие направления.</p>
+                    </div>
+                    <div class="expat-card">
+                        <h3>🏙️ <span class="lang lang-en lang-active">Local Guidance</span><span class="lang lang-ru">Локальные рекомендации</span></h3>
+                        <p class="lang lang-en lang-active">Ask us for pet-friendly taxis, groomers, boarding, and trusted pet transport partners across Tbilisi.</p>
+                        <p class="lang lang-ru">Мы подскажем pet-friendly такси, грумеров, гостиницы и проверенных перевозчиков животных по всему Тбилиси.</p>
+                    </div>
+                </div>
+
+                <div class="expat-cta">
+                    <a href="/consultation.html" class="btn btn-secondary">
+                        <span class="lang lang-en lang-active">Book a visit</span>
+                        <span class="lang lang-ru">Записаться на приём</span>
+                    </a>
+                    <a href="https://m.me/bionikaclinic?text=Hello!%20I%20need%20an%20English%20speaking%20vet%20in%20Tbilisi" class="btn btn-primary btn-messenger" target="_blank" rel="noopener">
+                        <span class="lang lang-en lang-active">WhatsApp support</span>
+                        <span class="lang lang-ru">Связаться в WhatsApp</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pet Travel Hub -->
+        <section class="travel-hub" id="pet-passport">
+            <div class="container">
+                <div class="section-title">
+                    <h2>
+                        <span class="lang lang-en lang-active">Pet Passport & Travel Hub</span>
+                        <span class="lang lang-ru">Центр оформления пет-паспортов</span>
+                    </h2>
+                    <p class="section-subtitle lang lang-en lang-active">Everything you need to fly out of Georgia with your pet smoothly, on time, and in full compliance with EU and UK regulations.</p>
+                    <p class="section-subtitle lang lang-ru">Всё необходимое для выезда из Грузии с питомцем вовремя и в полном соответствии с требованиями ЕС и Великобритании.</p>
+                </div>
+
+                <div class="travel-grid">
+                    <div class="travel-card">
+                        <h3>📘 <span class="lang lang-en lang-active">EU Pet Passport</span><span class="lang lang-ru">EU pet passport</span></h3>
+                        <p class="lang lang-en lang-active">We issue EU-compliant passports, document vaccinations, microchip numbers, and rabies titre results with official stamps and signatures.</p>
+                        <p class="lang lang-ru">Мы оформляем паспорта, соответствующие стандартам ЕС, фиксируем прививки, номера микрочипов и титры на бешенство с официальными печатями и подписями.</p>
+                    </div>
+                    <div class="travel-card">
+                        <h3>🔬 <span class="lang lang-en lang-active">Rabies Titre Scheduling</span><span class="lang lang-ru">Организация титров на бешенство</span></h3>
+                        <p class="lang lang-en lang-active">Our team coordinates blood draws, accredited laboratory logistics, and the mandatory 21/30/90-day waiting periods.</p>
+                        <p class="lang lang-ru">Мы организуем забор крови, логистику в аккредитованные лаборатории и соблюдение обязательных сроков 21/30/90 дней.</p>
+                    </div>
+                    <div class="travel-card">
+                        <h3>🛫 <span class="lang lang-en lang-active">Airline Forms & Guidance</span><span class="lang lang-ru">Документы для авиаперевозки</span></h3>
+                        <p class="lang lang-en lang-active">We complete airline certificates, advise on carrier sizing and IATA rules, and share stress-free travel tips for every route.</p>
+                        <p class="lang lang-ru">Мы заполняем ветеринарные сертификаты авиакомпаний, подсказываем размеры переносок и правила IATA, делимся советами для спокойного перелёта.</p>
+                    </div>
+                </div>
+
+                <div class="travel-cta">
+                    <a href="/services/pet-passport.html" class="btn btn-secondary">
+                        <span class="lang lang-en lang-active">Learn about travel documents</span>
+                        <span class="lang lang-ru">Узнать о документах для поездки</span>
+                    </a>
+                    <a href="https://m.me/bionikaclinic?text=Need%20pet%20passport%20and%20travel%20documents%20from%20Tbilisi" class="btn btn-primary btn-messenger" target="_blank" rel="noopener">
+                        <span class="lang lang-en lang-active">Request a travel plan</span>
+                        <span class="lang lang-ru">Получить дорожный план</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="care-overview" id="process">
+            <div class="container">
+                <div class="section-title">
+                    <h2>
+                        <span class="lang lang-en lang-active">How Your Appointment Works</span>
+                        <span class="lang lang-ru">Как проходит визит в клинику</span>
+                    </h2>
+                    <p class="section-subtitle lang lang-en lang-active">Transparent steps help you plan the visit, understand every procedure, and keep your pet relaxed from arrival to follow-up.</p>
+                    <p class="section-subtitle lang lang-ru">Прозрачные шаги помогают спланировать визит, понять каждую процедуру и сохранить спокойствие питомца от приёма до контрольного осмотра.</p>
+                </div>
+                <ol class="procedure-steps">
+                    <li>
+                        <strong class="lang lang-en lang-active">Check-in & Medical History:</strong>
+                        <strong class="lang lang-ru">Регистрация и история:</strong>
+                        <span class="lang lang-en lang-active">We welcome you at reception, review prior records, and note any new symptoms or travel plans.</span>
+                        <span class="lang lang-ru">Мы встречаем вас на ресепшене, изучаем предыдущие записи и фиксируем новые симптомы или планы путешествий.</span>
+                    </li>
+                    <li>
+                        <strong class="lang lang-en lang-active">Veterinary Consultation:</strong>
+                        <strong class="lang lang-ru">Консультация ветеринара:</strong>
+                        <span class="lang lang-en lang-active">Your veterinarian performs a nose-to-tail examination, shares findings in English, and recommends diagnostics or treatments.</span>
+                        <span class="lang lang-ru">Ветеринар проводит осмотр от носа до хвоста, объясняет результаты на понятном английском и предлагает диагностику или лечение.</span>
+                    </li>
+                    <li>
+                        <strong class="lang lang-en lang-active">Personalised Plan & Follow-up:</strong>
+                        <strong class="lang lang-ru">Индивидуальный план и контроль:</strong>
+                        <span class="lang lang-en lang-active">You receive written instructions, medication schedule, and reminders for boosters or rechecks via phone or WhatsApp.</span>
+                        <span class="lang lang-ru">Вы получаете письменные рекомендации, график лекарств и напоминания о бустерах или повторных визитах по телефону или WhatsApp.</span>
+                    </li>
+                </ol>
+                <div class="cta-section">
+                    <div class="cta-buttons">
+                        <a href="/consultation.html" class="btn btn-secondary">
+                            <span class="lang lang-en lang-active">Book your appointment</span>
+                            <span class="lang lang-ru">Записаться на приём</span>
+                        </a>
+                        <a href="https://m.me/bionikaclinic?text=I%20would%20like%20to%20book%20an%20appointment%20at%20Bionika%20Vet%20Clinic" class="btn btn-primary btn-messenger" target="_blank" rel="noopener">
+                            <span class="lang lang-en lang-active">Chat with our team</span>
+                            <span class="lang lang-ru">Написать нашей команде</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us Section -->
+        <section class="why-choose" id="why-choose">
+            <div class="container">
+                <div class="section-title">
+                    <h2>
+                        <span class="lang lang-en lang-active">Why Choose Bionika Vet Clinic</span>
+                        <span class="lang lang-ru">Почему выбирают клинику Bionika</span>
+                    </h2>
+                    <p class="section-subtitle lang lang-en lang-active">The trusted vet clinic in Tbilisi for families, expats, and travelers who expect clear communication and modern medicine.</p>
+                    <p class="section-subtitle lang lang-ru">Надёжная ветеринарная клиника в Тбилиси для семей, экспатов и путешественников, ценящих понятное общение и современную медицину.</p>
+                </div>
+
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <div class="feature-icon">🌍</div>
+                        <h3>
+                            <span class="lang lang-en lang-active">Multilingual Team</span>
+                            <span class="lang lang-ru">Мультиязычная команда</span>
+                        </h3>
+                        <p class="feature-description lang lang-en lang-active">Consultations in English with support in additional languages so every owner understands the diagnosis and treatment plan.</p>
+                        <p class="feature-description lang lang-ru">Консультации на английском языке с дополнительной языковой поддержкой, чтобы каждый владелец понимал диагноз и план лечения.</p>
+                    </div>
+
+                    <div class="feature-item">
+                        <div class="feature-icon">⭐</div>
+                        <h3>
+                            <span class="lang lang-en lang-active">Trusted by 1,064+ Clients</span>
+                            <span class="lang lang-ru">Доверие более 1&nbsp;064 клиентов</span>
+                        </h3>
+                        <p class="feature-description lang lang-en lang-active">A 4.8-star reputation built on transparent pricing, gentle care, and timely follow-ups for every species and breed.</p>
+                        <p class="feature-description lang lang-ru">Репутация 4.8 звезды благодаря прозрачным ценам, бережному уходу и своевременным контрольным визитам для каждого питомца.</p>
+                    </div>
+
+                    <div class="feature-item">
+                        <div class="feature-icon">🏥</div>
+                        <h3>
+                            <span class="lang lang-en lang-active">Modern Equipment</span>
+                            <span class="lang lang-ru">Современное оборудование</span>
+                        </h3>
+                        <p class="feature-description lang lang-en lang-active">Digital X-ray, ultrasound, anaesthesia monitoring, and dental units deliver hospital-grade veterinary care in Isani.</p>
+                        <p class="feature-description lang lang-ru">Цифровой рентген, УЗИ, мониторинг анестезии и стоматологические установки обеспечивают уровень клиники-стационара в Исани.</p>
+                    </div>
+
+                    <div class="feature-item">
+                        <div class="feature-icon">📍</div>
+                        <h3>
+                            <span class="lang lang-en lang-active">Convenient Location</span>
+                            <span class="lang lang-ru">Удобное расположение</span>
+                        </h3>
+                        <p class="feature-description lang lang-en lang-active">Situated in the Isani district near Beri Gabriel Salosi church with free street parking and easy access from all of Tbilisi.</p>
+                        <p class="feature-description lang lang-ru">Находимся в районе Исани рядом с церковью Бери Габриэл Салоси; доступна бесплатная уличная парковка и удобные подъезды со всего Тбилиси.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials" id="testimonials">
+            <div class="container">
+                <div class="section-title">
+                    <h2>
+                        <span class="lang lang-en lang-active">What Our Clients Say</span>
+                        <span class="lang lang-ru">Отзывы наших клиентов</span>
+                    </h2>
+                    <p class="section-subtitle lang lang-en lang-active">Real experiences from pet owners across Tbilisi who trust Bionika with their companions.</p>
+                    <p class="section-subtitle lang lang-ru">Реальные истории владельцев питомцев из разных районов Тбилиси, доверяющих своих любимцев Bionika.</p>
+                </div>
+
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                        <p class="testimonial-text lang lang-en lang-active">"Amazing service! Dr. Anna speaks perfect English and helped my cat recover quickly from a serious infection. The clinic is modern and spotless. Highly recommend for all expats in Tbilisi!"</p>
+                        <p class="testimonial-text lang lang-ru">«Отличный сервис! Доктор Анна свободно говорит по-английски и быстро помогла моей кошке восстановиться после серьёзной инфекции. Клиника современная и очень чистая. Рекомендую всем экспатам в Тбилиси!»</p>
+                        <p class="testimonial-author lang lang-en lang-active">Sarah M.</p>
+                        <p class="testimonial-author lang lang-ru">Сара М.</p>
+                        <p class="testimonial-pet lang lang-en lang-active">Cat owner, Vake</p>
+                        <p class="testimonial-pet lang lang-ru">Владелица кошки, район Ваке</p>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                        <p class="testimonial-text lang lang-en lang-active">"Best veterinary clinic in Tbilisi! They prepared our dog's EU pet passport, handled the rabies titre, and guided us through every form. Professional, caring, and transparent with pricing."</p>
+                        <p class="testimonial-text lang lang-ru">«Лучшая ветеринарная клиника в Тбилиси! Они оформили EU pet passport для нашей собаки, организовали титр на бешенство и помогли заполнить все документы. Профессионально, заботливо и с прозрачными ценами.»</p>
+                        <p class="testimonial-author lang lang-en lang-active">David R.</p>
+                        <p class="testimonial-author lang lang-ru">Дэвид Р.</p>
+                        <p class="testimonial-pet lang lang-en lang-active">Dog owner, Saburtalo</p>
+                        <p class="testimonial-pet lang lang-ru">Владелец собаки, район Сабуртало</p>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                        <p class="testimonial-text lang lang-en lang-active">"Excellent veterinarians! Dr. Marina performed surgery on my Golden Retriever flawlessly, and the team sent updates every few hours. Bionika truly cares about pets."</p>
+                        <p class="testimonial-text lang lang-ru">«Отличные ветеринары! Доктор Марина безупречно провела операцию моему голден ретриверу, а команда присылала обновления каждые несколько часов. В Bionika действительно любят животных.»</p>
+                        <p class="testimonial-author lang lang-en lang-active">Giorgi K.</p>
+                        <p class="testimonial-author lang lang-ru">Георгий К.</p>
+                        <p class="testimonial-pet lang lang-en lang-active">Dog owner, Isani</p>
+                        <p class="testimonial-pet lang lang-ru">Владелец собаки, район Исани</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section" id="faq">
+            <div class="container">
+                <h2>
+                    <span class="lang lang-en lang-active">Frequently Asked Questions from Pet Owners in Tbilisi</span>
+                    <span class="lang lang-ru">Часто задаваемые вопросы владельцев питомцев в Тбилиси</span>
+                </h2>
+
+                <div class="faq-item">
+                    <h3>
+                        <span class="lang lang-en lang-active">Do your veterinarians speak English?</span>
+                        <span class="lang lang-ru">Говорят ли ваши ветеринары на английском?</span>
+                    </h3>
+                    <p class="lang lang-en lang-active">Yes. Our entire team communicates in English and provides medical summaries, invoices, and treatment plans in English to avoid misunderstandings.</p>
+                    <p class="lang lang-ru">Да. Вся наша команда общается на английском языке и выдаёт медицинские заключения, счета и планы лечения на английском, чтобы исключить недопонимание.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>
+                        <span class="lang lang-en lang-active">Can you prepare documents for travel to the EU or UK?</span>
+                        <span class="lang lang-ru">Поможете ли вы с документами для поездки в ЕС или Великобританию?</span>
+                    </h3>
+                    <p class="lang lang-en lang-active">We handle microchipping, vaccinations, rabies titre tests, and the EU Pet Passport. We also complete airline forms and veterinary health certificates and create a 21/30/90-day timeline so you meet every deadline.</p>
+                    <p class="lang lang-ru">Мы занимаемся чипированием, вакцинацией, титрами на бешенство и оформлением EU pet passport. Также заполняем формы авиакомпаний и ветеринарные сертификаты, составляя график 21/30/90 дней, чтобы вы уложились в сроки.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>
+                        <span class="lang lang-en lang-active">Is parking available near the clinic?</span>
+                        <span class="lang lang-ru">Есть ли парковка рядом с клиникой?</span>
+                    </h3>
+                    <p class="lang lang-en lang-active">Yes. Free street parking is located directly in front of the clinic on Beri Gabriel Salosi Avenue. On weekdays we recommend arriving 5–10 minutes early to find a spot.</p>
+                    <p class="lang lang-ru">Да. Бесплатная уличная парковка находится прямо перед клиникой на улице Бери Габриэл Салоси. В будние дни рекомендуем приезжать за 5–10 минут до записи, чтобы спокойно припарковаться.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>
+                        <span class="lang lang-en lang-active">What should I do if an emergency happens at night?</span>
+                        <span class="lang lang-ru">Что делать, если экстренная ситуация произошла ночью?</span>
+                    </h3>
+                    <p class="lang lang-en lang-active">Call +995 511 252 470 immediately. If the clinic is closed, our on-call veterinarian will guide you by phone and direct you to a 24/7 partner hospital in Tbilisi.</p>
+                    <p class="lang lang-ru">Немедленно позвоните по номеру +995 511 252 470. Если клиника закрыта, дежурный ветеринар проконсультирует вас по телефону и направит в круглосуточную клинику-партнёра в Тбилиси.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>
+                        <span class="lang lang-en lang-active">Do you register the microchip in international databases?</span>
+                        <span class="lang lang-ru">Регистрируете ли вы микрочип в международных базах?</span>
+                    </h3>
+                    <p class="lang lang-en lang-active">Yes. We register microchips in European databases such as EUROPETNET, issue confirmation documents, and prepare certificates required by the Georgian authorities.</p>
+                    <p class="lang lang-ru">Да. Мы регистрируем микрочипы в европейских базах, например EUROPETNET, выдаём подтверждения и готовим документы, необходимые для государственных ведомств Грузии.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Location Section -->
+        <section class="location" id="location">
+            <div class="container">
+                <div class="section-title">
+                    <h2>
+                        <span class="lang lang-en lang-active">Visit Our Clinic</span>
+                        <span class="lang lang-ru">Посетите нашу клинику</span>
+                    </h2>
+                    <p class="section-subtitle lang lang-en lang-active">Find us in the heart of Isani, Tbilisi.</p>
+                    <p class="section-subtitle lang lang-ru">Мы находимся в самом сердце района Исани, Тбилиси.</p>
+                </div>
+
+                <div class="location-content">
+                    <div class="location-info">
+                        <h3>
+                            <span class="lang lang-en lang-active">Contact Information</span>
+                            <span class="lang lang-ru">Контактная информация</span>
+                        </h3>
+
+                        <div class="info-item">
+                            <div class="info-icon">📍</div>
+                            <div class="info-text">
+                                <strong class="lang lang-en lang-active">Address</strong>
+                                <strong class="lang lang-ru">Адрес</strong>
+                                <span class="lang lang-en lang-active">63 Beri Gabriel Salosi Avenue<br>Isani District, Tbilisi 0162, Georgia<br>Opposite Beri Gabriel Salosi Church</span>
+                                <span class="lang lang-ru">ул. Бери Габриэл Салоси, 63<br>район Исани, Тбилиси 0162, Грузия<br>Напротив церкви Бери Габриэл Салоси</span>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="info-icon">📞</div>
+                            <div class="info-text">
+                                <strong class="lang lang-en lang-active">Phone</strong>
+                                <strong class="lang lang-ru">Телефон</strong>
+                                <a href="tel:+995511252470">+995 511 252 470</a><br>
+                                <span class="lang lang-en lang-active">Multilingual assistance available</span>
+                                <span class="lang lang-ru">Мультиязычная поддержка</span>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="info-icon">⏰</div>
+                            <div class="info-text">
+                                <strong class="lang lang-en lang-active">Working Hours</strong>
+                                <strong class="lang lang-ru">Часы работы</strong>
+                                <span class="lang lang-en lang-active">Open daily: 11:00 – 20:00<br>No appointment needed for consultations</span>
+                                <span class="lang lang-ru">Ежедневно с 11:00 до 20:00<br>Запись для консультаций не обязательна</span>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="info-icon">🅿️</div>
+                            <div class="info-text">
+                                <strong class="lang lang-en lang-active">Parking & Access</strong>
+                                <strong class="lang lang-ru">Парковка и доступ</strong>
+                                <span class="lang lang-en lang-active">Free street parking in front of the clinic. Landmark: Beri Gabriel Salosi Church.</span>
+                                <span class="lang lang-ru">Бесплатная уличная парковка перед клиникой. Ориентир — церковь Бери Габриэл Салоси.</span>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="info-icon">💬</div>
+                            <div class="info-text">
+                                <strong class="lang lang-en lang-active">WhatsApp</strong>
+                                <strong class="lang lang-ru">WhatsApp</strong>
+                                <a href="https://m.me/bionikaclinic" target="_blank" rel="noopener" class="lang lang-en lang-active">Message us on WhatsApp</a>
+                                <a href="https://m.me/bionikaclinic" target="_blank" rel="noopener" class="lang lang-ru">Написать нам в WhatsApp</a><br>
+                                <span class="lang lang-en lang-active">Quick booking & questions</span>
+                                <span class="lang lang-ru">Быстрая запись и ответы на вопросы</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="map-container">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2978.1234567890123!2d44.7838!3d41.7151!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDHCsDQyJzU0LjQiTiA0NMKwNDcnMDEuNyJF!5e0!3m2!1sen!2sge!4v1234567890123!5m2!1sen!2sge"
+                            width="600"
+                            height="400"
+                            style="border:0;"
+                            allowfullscreen=""
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="Bionika Veterinary Clinic Location">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- About Section -->
+                <div class="footer-section">
+                    <a href="index.html" class="footer-logo">
+                        <img src="images/logo.svg" alt="Bionika Veterinary Clinic logo" class="footer-logo-image" width="62" height="62">
+                    </a>
+                    <p class="lang lang-en lang-active">Professional veterinary clinic in Tbilisi providing comprehensive pet care services. Our experienced multilingual veterinary team is dedicated to keeping your pets healthy and happy.</p>
+                    <p class="lang lang-ru">Профессиональная ветеринарная клиника в Тбилиси, предлагающая комплексную заботу о питомцах. Наша опытная мультиязычная команда делает всё, чтобы ваши любимцы были здоровы и счастливы.</p>
+                    <p><strong class="lang lang-en lang-active">Multilingual Veterinary Team</strong><strong class="lang lang-ru">Мультиязычная ветеринарная команда</strong></p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-section">
+                    <h3>
+                        <span class="lang lang-en lang-active">Quick Links</span>
+                        <span class="lang lang-ru">Полезные ссылки</span>
+                    </h3>
+                    <ul class="footer-links">
+                        <li><a href="/index.html"><span class="lang lang-en lang-active">Home</span><span class="lang lang-ru">Главная</span></a></li>
+                        <li><a href="/consultation.html"><span class="lang lang-en lang-active">Consultation & Checkups</span><span class="lang lang-ru">Консультация и осмотры</span></a></li>
+                        <li><a href="/services/emergency.html"><span class="lang lang-en lang-active">Emergency & Urgent Care</span><span class="lang lang-ru">Экстренная помощь</span></a></li>
+                        <li><a href="/services/dentistry.html"><span class="lang lang-en lang-active">Veterinary Dentistry</span><span class="lang lang-ru">Ветеринарная стоматология</span></a></li>
+                        <li><a href="/services/vaccination.html"><span class="lang lang-en lang-active">Vaccination</span><span class="lang lang-ru">Вакцинация</span></a></li>
+                        <li><a href="/services/pet-passport.html"><span class="lang lang-en lang-active">Pet Passport & Microchip</span><span class="lang lang-ru">Пет-паспорт и чипирование</span></a></li>
+                        <li><a href="/services/surgery.html"><span class="lang lang-en lang-active">Surgery</span><span class="lang lang-ru">Хирургия</span></a></li>
+                        <li><a href="/index.html#location"><span class="lang lang-en lang-active">Contact</span><span class="lang lang-ru">Контакты</span></a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div class="footer-section">
+                    <h3>
+                        <span class="lang lang-en lang-active">Our Services</span>
+                        <span class="lang lang-ru">Наши услуги</span>
+                    </h3>
+                    <ul class="footer-links">
+                        <li><a href="/consultation.html"><span class="lang lang-en lang-active">Consultation - ₾50</span><span class="lang lang-ru">Консультация — ₾50</span></a></li>
+                        <li><a href="/services/vaccination.html"><span class="lang lang-en lang-active">Vaccination - ₾55-60</span><span class="lang lang-ru">Вакцинация — ₾55-60</span></a></li>
+                        <li><a href="/services/pet-passport.html"><span class="lang lang-en lang-active">Microchipping - ₾50</span><span class="lang lang-ru">Чипирование — ₾50</span></a></li>
+                        <li><a href="/services/dentistry.html"><span class="lang lang-en lang-active">Dentistry - From ₾250</span><span class="lang lang-ru">Стоматология — от ₾250</span></a></li>
+                        <li><a href="/services/surgery.html"><span class="lang lang-en lang-active">Surgery - From ₾180</span><span class="lang lang-ru">Хирургия — от ₾180</span></a></li>
+                        <li><a href="/services/emergency.html"><span class="lang lang-en lang-active">Emergency Support - Call Now</span><span class="lang lang-ru">Экстренная помощь — звоните</span></a></li>
+                        <li><a href="/services/grooming.html"><span class="lang lang-en lang-active">Grooming - From ₾80</span><span class="lang lang-ru">Груминг — от ₾80</span></a></li>
+                        <li><a href="/consultation.html#diagnostics"><span class="lang lang-en lang-active">Ultrasound - ₾50</span><span class="lang lang-ru">УЗИ — ₾50</span></a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div class="footer-section">
+                    <h3>
+                        <span class="lang lang-en lang-active">Contact Us</span>
+                        <span class="lang lang-ru">Свяжитесь с нами</span>
+                    </h3>
+                    <ul class="footer-links">
+                        <li>
+                            <span class="lang lang-en lang-active">📍 63 Beri Gabriel Salosi Avenue<br>Tbilisi 0162, Georgia</span>
+                            <span class="lang lang-ru">📍 ул. Бери Габриэл Салоси, 63<br>Тбилиси 0162, Грузия</span>
+                        </li>
+                        <li>
+                            <span class="lang lang-en lang-active">📞 <a href="tel:+995511252470">+995 511 252 470</a></span>
+                            <span class="lang lang-ru">📞 <a href="tel:+995511252470">+995 511 252 470</a></span>
+                        </li>
+                        <li>
+                            <span class="lang lang-en lang-active">⏰ Daily: 11:00 - 20:00</span>
+                            <span class="lang lang-ru">⏰ Ежедневно: 11:00 – 20:00</span>
+                        </li>
+                        <li>
+                            <a href="https://m.me/bionikaclinic" target="_blank" rel="noopener" class="btn btn-messenger" style="margin-top: 10px;">
+                                <span class="lang lang-en lang-active">💙 Message on Facebook</span>
+                                <span class="lang lang-ru">Записаться в WhatsApp</span>
+                            </a>
+                        </li>
+                    </ul>
+
+                    <!-- Social Media -->
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook" title="Facebook">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram" title="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.646-1.44-1.44 0-.794.646-1.439 1.44-1.439.793-.001 1.44.645 1.44 1.439z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <p>&copy; 2025 Bionika Veterinary Clinic. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Messenger Button -->
+    <a href="https://m.me/bionikaclinic"
+       class="floating-messenger"
+       target="_blank"
+       rel="noopener"
+       aria-label="Message us on Facebook">
+        💙
+    </a>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do your veterinarians speak English?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The Bionika team communicates in English and provides medical summaries, invoices, and treatment plans in English so pet owners fully understand every step."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can Bionika prepare an EU Pet Passport and travel documents?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We handle microchipping, vaccinations, rabies titre testing, and EU Pet Passport completion. Our team also fills out airline forms and veterinary certificates for travel to the EU, UK, and beyond."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is parking available near Bionika Veterinary Clinic in Tbilisi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Free street parking is available directly outside the clinic on Beri Gabriel Salosi Avenue. We recommend arriving a few minutes early on weekdays to secure a space."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I do if an emergency happens at night when the clinic is closed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Call +995 511 252 470 immediately. Our on-call veterinarian will advise you on stabilising your pet and direct you to a 24/7 partner hospital in Tbilisi."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Bionika register microchips in international databases?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We register microchips in European databases such as EUROPETNET, issue confirmation documents, and prepare any paperwork required by Georgian authorities."
+          }
+        }
+      ]
+    }
+    </script>
+
+    <!-- JavaScript -->
+    <script src="js/main.js" defer></script>
+
+</body>
+</html>

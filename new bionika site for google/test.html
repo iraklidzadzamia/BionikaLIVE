@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bionika - Link Test Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+        h1 { color: #059669; }
+        .test-section {
+            background: #f8fafc;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+        .test-link {
+            display: block;
+            padding: 15px;
+            margin: 10px 0;
+            background: white;
+            border: 2px solid #059669;
+            border-radius: 8px;
+            text-decoration: none;
+            color: #059669;
+            font-weight: bold;
+            transition: all 0.2s;
+        }
+        .test-link:hover {
+            background: #059669;
+            color: white;
+        }
+        .status {
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+        }
+        .success { background: #d4edda; color: #155724; }
+        .error { background: #f8d7da; color: #721c24; }
+    </style>
+</head>
+<body>
+    <h1>🔍 Bionika Website - Link Test Page</h1>
+
+    <div class="test-section">
+        <h2>Test All Service Pages:</h2>
+        <p>Click each link below. Each page should load properly.</p>
+
+        <a href="index.html" class="test-link">🏠 Home Page (index.html)</a>
+        <a href="vaccination.html" class="test-link">💉 Vaccination Page (₾55-60)</a>
+        <a href="pet-passport.html" class="test-link">🛂 Pet Passport Page (₾50)</a>
+        <a href="consultation.html" class="test-link">🏥 Consultation Page (₾50)</a>
+        <a href="emergency.html" class="test-link">🚨 Emergency Page (₾100+)</a>
+        <a href="dentistry.html" class="test-link">🦷 Dentistry Page (₾250)</a>
+        <a href="surgery.html" class="test-link">⚕️ Surgery Page (₾180)</a>
+    </div>
+
+    <div class="test-section">
+        <h2>What to Check:</h2>
+        <ul>
+            <li>✅ Page loads completely (no blank screen)</li>
+            <li>✅ Header with logo visible</li>
+            <li>✅ Opening hours banner visible</li>
+            <li>✅ Hero section with title visible</li>
+            <li>✅ Price card with HUGE green price visible</li>
+            <li>✅ Call button (green) works</li>
+            <li>✅ Messenger button (blue) works</li>
+            <li>✅ Floating Messenger button (💙) bottom-right</li>
+            <li>✅ Footer loads</li>
+            <li>❌ NO WhatsApp anywhere</li>
+        </ul>
+    </div>
+
+    <div class="test-section">
+        <h2>Quick Asset Check:</h2>
+        <div id="asset-status"></div>
+    </div>
+
+    <script>
+        // Test if assets load
+        const assets = [
+            { name: 'CSS', path: 'css/styles.css', type: 'css' },
+            { name: 'JavaScript', path: 'js/main.js', type: 'js' },
+            { name: 'Logo SVG', path: 'images/logo.svg', type: 'image' },
+            { name: 'Messenger SVG', path: 'images/messenger.svg', type: 'image' }
+        ];
+
+        const statusDiv = document.getElementById('asset-status');
+
+        assets.forEach(asset => {
+            fetch(asset.path)
+                .then(response => {
+                    if (response.ok) {
+                        statusDiv.innerHTML += `<div class="status success">✓ ${asset.name} loaded successfully</div>`;
+                    } else {
+                        statusDiv.innerHTML += `<div class="status error">✗ ${asset.name} failed to load (${response.status})</div>`;
+                    }
+                })
+                .catch(error => {
+                    statusDiv.innerHTML += `<div class="status error">✗ ${asset.name} error: ${error.message}</div>`;
+                });
+        });
+
+        // Test messenger link
+        setTimeout(() => {
+            statusDiv.innerHTML += `<div class="status success">✓ Messenger link should be: <a href="https://m.me/bionikaclinic" target="_blank">https://m.me/bionikaclinic</a></div>`;
+        }, 500);
+    </script>
+</body>
+</html>

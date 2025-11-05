@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Primary Meta Tags -->
+    <title>Veterinary Consultation Tbilisi | Wellness Exam ₾50 | Bionika Vet</title>
+    <meta name="title" content="Veterinary Consultation Tbilisi | Wellness Exam ₾50 | Bionika Vet">
+    <meta name="description" content="Book a multilingual, English-speaking veterinarian in Tbilisi. Wellness exams, diagnostics, second opinions. ₾50 consultation. Call +995 511 252 470.">
+    <meta name="keywords" content="veterinary consultation Tbilisi, wellness exam Tbilisi, English speaking vet Georgia, pet doctor Tbilisi, preventive care Tbilisi">
+    <link rel="canonical" href="https://bionikavet.online/consultation">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://bionikavet.online/consultation">
+    <meta property="og:title" content="Veterinary Consultation Tbilisi | Wellness Exam ₾50 | Bionika Vet">
+    <meta property="og:description" content="Wellness exams, diagnostics and preventive plans from multilingual veterinarians in Tbilisi. Book your visit today.">
+    <meta property="og:image" content="https://bionikavet.online/images/og-image.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://bionikavet.online/consultation">
+    <meta property="twitter:title" content="Veterinary Consultation Tbilisi | Wellness Exam ₾50 | Bionika Vet">
+    <meta property="twitter:description" content="Wellness exams, diagnostics and preventive plans from multilingual veterinarians in Tbilisi. Book your visit today.">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/favicon.png">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Preconnect for Performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "VeterinaryCare",
+      "name": "Bionika Veterinary Clinic",
+      "image": "https://thriving-gnome-830501.netlify.app/images/logo.png",
+      "url": "https://bionikavet.online",
+      "telephone": "+995511252470",
+      "priceRange": "₾₾",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "63 Beri Gabriel Salosi Avenue",
+        "addressLocality": "Tbilisi",
+        "addressRegion": "Isani",
+        "postalCode": "0162",
+        "addressCountry": "GE"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "41.7151",
+        "longitude": "44.7838"
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "11:00",
+        "closes": "20:00"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "reviewCount": "1064"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Veterinary Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Veterinary Consultation",
+              "description": "Professional wellness exam in Tbilisi with a multilingual veterinary team"
+            },
+            "price": "50",
+            "priceCurrency": "GEL"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Pet Vaccination",
+              "description": "Complete vaccination programs for dogs and cats in Tbilisi"
+            },
+            "price": "55",
+            "priceCurrency": "GEL"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Microchip & Pet Passport",
+              "description": "Pet microchipping and EU pet passport services in Tbilisi"
+            },
+            "price": "50",
+            "priceCurrency": "GEL"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Veterinary Dentistry",
+              "description": "Pet dental care including teeth cleaning and scaling in Tbilisi"
+            },
+            "price": "250",
+            "priceCurrency": "GEL"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Veterinary Surgery",
+              "description": "Safe surgical procedures including spaying and neutering in Tbilisi"
+            },
+            "price": "180",
+            "priceCurrency": "GEL"
+          }
+        ]
+      }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MedicalProcedure",
+      "name": "Veterinary Consultation",
+      "description": "Comprehensive wellness examinations, diagnostics, and preventive care planning for pets in Tbilisi, Georgia",
+      "procedureType": "Examination",
+      "howPerformed": "A multilingual veterinarian performs a full nose-to-tail assessment, reviews medical history, and recommends diagnostics or treatments",
+      "preparation": "Bring vaccination records, current medications, and note any changes in appetite, behavior, or travel plans",
+      "followUp": "Follow the personalised care plan with revisit timelines, booster reminders, and WhatsApp check-ins",
+      "offers": {
+        "@type": "Offer",
+        "price": "50",
+        "priceCurrency": "GEL",
+        "availability": "https://schema.org/InStock"
+      },
+      "provider": {
+        "@type": "VeterinaryCare",
+        "name": "Bionika Veterinary Clinic",
+        "telephone": "+995511252470"
+      }
+    }
+    </script>
+
+    <!-- Google Analytics (commented out - user will add their ID) -->
+    <!-- 
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XXXXXXXXXX');
+    </script>
+    -->
+
+    <!-- Event Tracking Script -->
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      document.querySelectorAll('a[href*="wa.me"]').forEach(function(link) {
+        link.addEventListener('click', function() {
+          if (typeof gtag !== 'undefined') {
+            gtag('event', 'whatsapp_click', {
+              'event_category': 'engagement',
+              'event_label': 'WhatsApp Button'
+            });
+          }
+          console.log('WhatsApp clicked');
+        });
+      });
+
+      document.querySelectorAll('a[href^="tel:"]').forEach(function(link) {
+        link.addEventListener('click', function() {
+          if (typeof gtag !== 'undefined') {
+            gtag('event', 'phone_click', {
+              'event_category': 'engagement',
+              'event_label': 'Phone Number'
+            });
+          }
+          console.log('Phone clicked');
+        });
+      });
+
+      var reportedDepths = new Set();
+      window.addEventListener('scroll', function() {
+        var maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+        if (maxScroll <= 0) { return; }
+        var currentScroll = Math.round((window.scrollY / maxScroll) * 100);
+        var bucket = Math.floor(currentScroll / 25) * 25;
+        if (bucket >= 25 && bucket <= 100 && !reportedDepths.has(bucket)) {
+          reportedDepths.add(bucket);
+          if (typeof gtag !== 'undefined') {
+            gtag('event', 'scroll_depth', {
+              'event_category': 'engagement',
+              'event_label': bucket + '%'
+            });
+          }
+        }
+      });
+    });
+    </script>
+</head>
+<body>
+    <!-- Skip to main content - Accessibility -->
+    <a href="#main-content" class="skip-to-main">Skip to main content</a>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <!-- Logo -->
+            <a href="index.html" class="logo">
+                <img src="images/logo.svg" alt="Bionika Veterinary Clinic logo" class="logo-image" width="48" height="48">
+            </a>
+
+            <!-- Navigation -->
+            <nav class="nav">
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a href="#" class="nav-link">Services ▾</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="consultation.html" class="nav-link">Consultation & Checkups</a></li>
+                            <li><a href="emergency.html" class="nav-link">Emergency & Urgent Care</a></li>
+                            <li><a href="vaccination.html" class="nav-link">Vaccination</a></li>
+                            <li><a href="dentistry.html" class="nav-link">Veterinary Dentistry</a></li>
+                            <li><a href="surgery.html" class="nav-link">Surgery</a></li>
+                            <li><a href="passport.html" class="nav-link">Pet Passport & Microchip</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link">Contact</a>
+                    </li>
+                </ul>
+
+                <!-- Header Phone (Desktop) -->
+                <a href="tel:+995511252470" class="header-phone">
+                    📞 511 252 470
+                </a>
+
+                <!-- WhatsApp Button (Mobile) -->
+                <a href="https://wa.me/995511252470?text=Hello!%20I'd%20like%20to%20book%20a%20consultation%20at%20Bionika%20Vet%20Clinic" class="whatsapp-header-btn" target="_blank" rel="noopener" aria-label="Contact via WhatsApp">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                    </svg>
+                </a>
+
+                <!-- Mobile Menu Toggle -->
+                <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Page Hero -->
+        <section class="page-hero">
+            <div class="container">
+                <h1>Veterinary Consultation in Tbilisi</h1>
+                <p>Comprehensive wellness exams, diagnostics, and preventive care from multilingual, English-speaking veterinarians</p>
+            </div>
+        </section>
+
+        <!-- Page Content -->
+        <section class="page-content">
+            <div class="container">
+                <div class="content-wrapper">
+                    <!-- Main Content -->
+                    <div class="main-content">
+                        <h2>What to Expect During Your Visit</h2>
+                        <p>Every consultation at Bionika starts with a full nose-to-tail evaluation performed by experienced veterinarians who communicate clearly in English and provide multilingual support. We review vaccination history, diet, lifestyle, travel plans, and any concerns you have noticed at home. Our goal is to build a personalised care plan that keeps your pet healthy in Tbilisi’s climate and lifestyle.</p>
+                        <p>Thanks to our in-house diagnostics — digital ultrasound, laboratory bloodwork, microscopy, and dental X-ray — we can provide answers the same day. Need a second opinion or translation of previous records? Bring them with you and we will prepare a detailed summary in your language.</p>
+
+                        <section class="content-expanded">
+                            <div class="content-section">
+                                <h2>Pricing & Packages</h2>
+                                <ul class="service-list">
+                                    <li><strong>Standard Consultation:</strong> ₾50 — includes physical exam, health history review, and written recommendations.</li>
+                                    <li><strong>Puppy & Kitten Starter Visit:</strong> ₾65 — consultation plus vaccine planning, deworming protocol, and nutrition guidance.</li>
+                                    <li><strong>Senior Pet Checkup:</strong> ₾80 — consultation with mobility screening, blood pressure measurement, and senior lab panel overview.</li>
+                                    <li><strong>Second Opinion Review:</strong> ₾90 — full case review with translation of previous notes, test interpretation, and treatment roadmap.</li>
+                                </ul>
+                                <p>Need vaccination, dental cleaning, or surgery after the consultation? We provide transparent estimates and coordinate the schedule before you leave the clinic.</p>
+                            </div>
+
+                            <div class="content-section">
+                                <h2>Same-Day Diagnostics Available</h2>
+                                <ul class="service-list">
+                                    <li>Point-of-care blood tests (CBC, biochemistry, thyroid, CRP).</li>
+                                    <li>Ultrasound of abdomen, heart, pregnancy confirmation.</li>
+                                    <li>X-ray imaging and dental radiography.</li>
+                                    <li>Parasite testing (fecal, skin scrapings, Giardiasis).</li>
+                                    <li>Rapid infectious disease panels for dogs and cats.</li>
+                                </ul>
+                                <p>We deliver results in English or your preferred language with a clear treatment plan. All data can be shared via email or WhatsApp for your records.</p>
+                            </div>
+
+                            <div class="content-section">
+                                <h2>Perfect for New Arrivals and Expats</h2>
+                                <p>Relocated to Georgia with your pet? We update microchip registrations, translate vaccine passports, and plan the next booster according to EU or UK rules. Our team guides you through local regulations, reputable pet services, and travel requirements so you feel at home quickly.</p>
+                                <p>Planning a move out of Georgia? During your consultation we outline the export timeline, including rabies titers, health certificates, and airline forms.</p>
+                            </div>
+
+                            <div class="content-section">
+                                <h2>When to Book an Urgent Consultation</h2>
+                                <p>Contact us immediately if you notice lethargy, vomiting lasting more than 24 hours, refusal to eat, breathing difficulties, or sudden behavioral changes. Early diagnostics often prevent emergency situations. We keep priority slots every day for pets in distress.</p>
+                                <p>Outside of working hours call +995 511 252 470 — our on-call veterinarian will guide you and connect you with an emergency partner if hospitalisation is required.</p>
+                            </div>
+                        </section>
+
+                        <div class="cta-section">
+                            <h2>Ready to Book Your Consultation?</h2>
+                            <p>We welcome walk-ins, but scheduling ahead guarantees minimal wait time and prepares our team for specific diagnostics.</p>
+                            <div class="cta-buttons">
+                                <a href="https://wa.me/995511252470?text=Hello!%20I'd%20like%20to%20book%20a%20consultation%20at%20Bionika%20Vet%20Clinic." class="btn btn-primary btn-whatsapp">Book via WhatsApp</a>
+                                <a href="tel:+995511252470" class="btn btn-secondary">Call 511 252 470</a>
+                            </div>
+                        </div>
+
+                        <div class="faq-section">
+                            <h2>Consultation FAQ</h2>
+                            <div class="faq-item">
+                                <h3>Do I need to book in advance?</h3>
+                                <p>Walk-ins are accepted, but we recommend reserving a time via phone or WhatsApp so the veterinarian can prepare diagnostics and you avoid waiting.</p>
+                            </div>
+                            <div class="faq-item">
+                                <h3>Will I receive the report in English?</h3>
+                                <p>Yes. After each visit we provide a written summary in English with medication dosages, follow-up dates, and lifestyle notes.</p>
+                            </div>
+                            <div class="faq-item">
+                                <h3>How long does the consultation take?</h3>
+                                <p>A standard exam lasts 25–30 minutes. Ultrasound or laboratory work may require extra time, and we will let you know in advance.</p>
+                            </div>
+                            <div class="faq-item">
+                                <h3>Can you review previous test results?</h3>
+                                <p>Please bring any discharge papers or lab reports. We translate and interpret them, then add the findings to your pet’s medical record.</p>
+                            </div>
+                            <div class="faq-item">
+                                <h3>What payment methods are available?</h3>
+                                <p>We accept cash, Georgian bank cards, and online transfers. Corporate clients can request a formal invoice.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sidebar -->
+                    <aside class="sidebar">
+                        <div class="sidebar-card">
+                            <h3>Consultation Overview</h3>
+                            <ul class="sidebar-list">
+                                <li><strong>Price:</strong> from ₾50</li>
+                                <li><strong>Languages:</strong> English (Georgian support available)</li>
+                                <li><strong>Diagnostics:</strong> laboratory, ultrasound, X-ray</li>
+                                <li><strong>Address:</strong> 63 Beri Gabriel Salosi Ave</li>
+                            </ul>
+                        </div>
+
+                        <div class="sidebar-card highlight">
+                            <h3>Bring to Your Visit</h3>
+                            <ul class="sidebar-list">
+                                <li>Pet passport or vaccination booklet</li>
+                                <li>List of medications and supplements</li>
+                                <li>Photos or videos of symptoms, if available</li>
+                                <li>Questions you want to discuss</li>
+                            </ul>
+                        </div>
+
+                        <div class="sidebar-card">
+                            <h3>Opening Hours</h3>
+                            <p>Daily: 11:00 — 20:00</p>
+                            <p>For emergencies call +995 511 252 470</p>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <section class="related-services">
+            <div class="container">
+                <h2>Related Veterinary Services</h2>
+                <div class="related-grid">
+                    <a href="emergency.html" class="related-card">
+                        <h3>Emergency & Urgent Care</h3>
+                        <p>Травмы, интоксикации, срочные операции</p>
+                        <span class="price">Call 511 252 470</span>
+                    </a>
+                    <a href="vaccination.html" class="related-card">
+                        <h3>Vaccination</h3>
+                        <p>Полный календарь прививок</p>
+                        <span class="price">₾55-60</span>
+                    </a>
+                    <a href="dentistry.html" class="related-card">
+                        <h3>Dentistry</h3>
+                        <p>Профилактика и лечение зубов</p>
+                        <span class="price">From ₾250</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <!-- About Section -->
+                <div class="footer-section">
+                    <a href="index.html" class="footer-logo">
+                        <img src="images/logo.svg" alt="Bionika Veterinary Clinic logo" class="footer-logo-image" width="62" height="62">
+                    </a>
+                    <p>Professional veterinary clinic in Tbilisi providing comprehensive pet care services. Our experienced multilingual veterinary team is dedicated to keeping your pets healthy and happy.</p>
+                    <p><strong>Multilingual Veterinary Team</strong></p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="consultation.html">Consultation & Checkups</a></li>
+                        <li><a href="emergency.html">Emergency & Urgent Care</a></li>
+                        <li><a href="dentistry.html">Veterinary Dentistry</a></li>
+                        <li><a href="vaccination.html">Vaccination</a></li>
+                        <li><a href="passport.html">Pet Passport & Microchip</a></li>
+                        <li><a href="surgery.html">Surgery</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div class="footer-section">
+                    <h3>Our Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="consultation.html">Consultation - ₾50</a></li>
+                        <li><a href="vaccination.html">Vaccination - ₾55-60</a></li>
+                        <li><a href="passport.html">Microchipping - ₾50</a></li>
+                        <li><a href="dentistry.html">Dentistry - From ₾250</a></li>
+                        <li><a href="surgery.html">Surgery - From ₾180</a></li>
+                        <li><a href="emergency.html">Emergency Support - Call Now</a></li>
+                        <li><a href="consultation.html#main-content">Wellness Plans</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <ul class="footer-links">
+                        <li>📍 63 Beri Gabriel Salosi Avenue, Tbilisi 0162, Georgia</li>
+                        <li>📞 <a href="tel:+995511252470">+995 511 252 470</a></li>
+                        <li>⏰ Daily: 11:00 - 20:00</li>
+                        <li>
+                            <a href="https://wa.me/995511252470" target="_blank" rel="noopener" class="btn btn-whatsapp" style="margin-top: 10px;">
+                                WhatsApp Booking
+                            </a>
+                        </li>
+                    </ul>
+
+                    <!-- Social Media -->
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook" title="Facebook">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram" title="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.646-1.44-1.44 0-.794.646-1.439 1.44-1.439.793-.001 1.44.645 1.44 1.439z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <p>&copy; 2025 Bionika Veterinary Clinic. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/995511252470?text=Hello!%20I'd%20like%20to%20book%20a%20consultation%20at%20Bionika%20Vet%20Clinic.%20" 
+       class="whatsapp-float" 
+       target="_blank"
+       aria-label="Contact us on WhatsApp">
+      <svg width="32" height="32" viewBox="0 0 32 32" fill="white">
+        <path d="M16 0C7.164 0 0 7.164 0 16c0 2.828.736 5.484 2.028 7.78L.068 31.292l7.716-2.028C10.08 30.556 12.964 31.292 16 31.292c8.836 0 16-7.164 16-16S24.836 0 16 0zm0 29.36c-2.544 0-5.004-.684-7.152-1.984l-.512-.304-5.312 1.392 1.42-5.188-.332-.532C2.732 20.596 1.932 18.356 1.932 16c0-7.756 6.312-14.068 14.068-14.068S30.068 8.244 30.068 16 23.756 30.068 16 30.068z"/>
+        <path d="M23.116 19.228c-.388-.196-2.296-1.132-2.652-1.26-.356-.132-.616-.196-.876.196-.26.388-1.008 1.26-1.236 1.52-.228.26-.456.292-.844.096-.388-.196-1.64-.604-3.124-1.928-1.156-1.032-1.936-2.308-2.164-2.696-.228-.388-.024-.596.172-.792.176-.176.388-.456.584-.684.196-.228.26-.388.388-.648.132-.26.068-.488-.032-.684-.1-.196-.876-2.112-1.2-2.888-.316-.756-.636-.652-.876-.664-.228-.012-.488-.012-.748-.012s-.684.096-.876.484c-.292.388-1.112 1.088-1.112 2.652s1.136 3.076 1.296 3.288c.16.212 2.244 3.428 5.436 4.804.76.328 1.352.524 1.812.672.764.244 1.46.208 2.008.128.612-.092 1.888-.772 2.152-1.516.264-.744.264-1.38.184-1.516-.08-.132-.292-.212-.68-.408z"/>
+      </svg>
+    </a>
+
+    <!-- JavaScript -->
+    <script src="js/main.js" defer></script>
+</body>
+</html>
