@@ -7,7 +7,7 @@ Disallow: /cgi-bin/
 Disallow: /admin/
 
 # Sitemap location
-Sitemap: https://bionikavet.online/sitemap.xml
+Sitemap: https://bionika.ge/sitemap.xml
 
 # Crawl-delay (optional - prevents server overload)
 Crawl-delay: 1
